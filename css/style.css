@@ -34,7 +34,7 @@ body.js-ready {
    ───────────────────────────── */
 #top-loader {
     position: fixed;
-    /* ostaje “zalepjen” */
+    /* ostaje “zalepljen” */
     left: 0;
     top: 0;
     /* JS će ga spustiti na dno headera */

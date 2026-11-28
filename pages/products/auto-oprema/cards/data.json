@@ -1,6 +1,6 @@
 {
   "category": "auto-oprema",
-  "total_products": 30,
+  "total_products": 31,
   "page_size": 18,
   "products": [
     {
@@ -197,6 +197,19 @@
       "brand": "Gembird",
       "sku": "TA-CHHR-02",
       "gtin13": "8716309087278"
+    },
+    {
+      "listing_id": "KPF-000411",
+      "name": "Dupli USB auto punjač, QC 3.0, 36W – Gembird TA-U2QC3-CAR-01",
+      "price_rsd": 799,
+      "slug": "gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w",
+      "category": "auto-oprema",
+      "group": "usb-punjaci",
+      "date_added_sort": "2026-11-28",
+      "img_thumb": "/images/products/gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "TA-U2QC3-CAR-01",
+      "gtin13": "8716309119412"
     },
     {
       "listing_id": "KPF-000418",

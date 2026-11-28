@@ -2461,6 +2461,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kupify.rs/pages/products/auto-oprema/gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kupify.rs/pages/products/audio-oprema/gembird-cca-uc35f-01-dac-usb-c-na-3-5mm-audio-adapter/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -2541,6 +2547,12 @@
   <url>
     <loc>https://kupify.rs/pages/products/audio-oprema/gembird-spk-b26-led-zvucnici/</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kupify.rs/pages/products/audio-oprema/microlab-b15-led-zvucnici/</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

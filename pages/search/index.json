@@ -4921,6 +4921,18 @@
       "q_ascii": "adapter dvi-d (24+1) muski na hdmi zenski – nedis cvbw34912at nedis cvbw34912at tv-i-video kablovi-i-adapteri nedis-cvbw34912at-adapter-dvi-d-muski-na-hdmi-zenski 5412810265466"
     },
     {
+      "listing_id": "KPF-000411",
+      "name": "Dupli USB auto punjač, QC 3.0, 36W – Gembird TA-U2QC3-CAR-01",
+      "slug": "gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w",
+      "category": "auto-oprema",
+      "group": "usb-punjaci",
+      "brand": "Gembird",
+      "sku": "TA-U2QC3-CAR-01",
+      "price_rsd": 799,
+      "img_thumb": "/images/products/gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w-01-thumb.webp",
+      "q_ascii": "dupli usb auto punjac, qc 3.0, 36w – gembird ta-u2qc3-car-01 gembird ta-u2qc3-car-01 auto-oprema usb-punjaci gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w 8716309119412"
+    },
+    {
       "listing_id": "KPF-000412",
       "name": "USB-C na 3.5mm audio adapter sa DAC čipom – Gembird CCA-UC3.5F-01-DAC",
       "slug": "gembird-cca-uc35f-01-dac-usb-c-na-3-5mm-audio-adapter",
@@ -5087,6 +5099,18 @@
       "price_rsd": 899,
       "img_thumb": "/images/products/gembird-spk-b26-led-zvucnici-01-thumb.webp",
       "q_ascii": "led rgb stereo zvucnici, usb, 3.5mm – gembird spk-b26 gembird spk-b26 audio-oprema zvucnici gembird-spk-b26-led-zvucnici 8602046512350"
+    },
+    {
+      "listing_id": "KPF-000426",
+      "name": "LED RGB stereo zvučnici, USB, 3.5mm – Microlab B15",
+      "slug": "microlab-b15-led-zvucnici",
+      "category": "audio-oprema",
+      "group": "zvucnici",
+      "brand": "Microlab",
+      "sku": "B15",
+      "price_rsd": 1099,
+      "img_thumb": "/images/products/microlab-b15-led-zvucnici-01-thumb.webp",
+      "q_ascii": "led rgb stereo zvucnici, usb, 3.5mm – microlab b15 microlab b15 audio-oprema zvucnici microlab-b15-led-zvucnici 6974229060418"
     }
   ]
 }
