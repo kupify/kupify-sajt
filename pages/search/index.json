@@ -5123,6 +5123,30 @@
       "price_rsd": 1799,
       "img_thumb": "/images/products/microlab-b56-drveni-pc-zvucnici-01-thumb.webp",
       "q_ascii": "drveni stereo zvucnici za pc, 3.5mm, usb – microlab b56 microlab b56 kompjuteri-i-oprema zvucnici microlab-b56-drveni-pc-zvucnici 6945198852083"
+    },
+    {
+      "listing_id": "KPF-000428",
+      "name": "Eksterno kućište za 2.5\" SATA HDD/SSD, USB 3.1 – UGREEN US300 (70498)",
+      "slug": "ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd",
+      "category": "kompjuteri-i-oprema",
+      "group": "hdd-ssd-oprema",
+      "brand": "UGREEN",
+      "sku": "US300 (70498)",
+      "price_rsd": 2999,
+      "img_thumb": "/images/products/ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd-01-thumb.webp",
+      "q_ascii": "eksterno kuciste za 2.5\" sata hdd/ssd, usb 3.1 – ugreen us300 (70498) ugreen us300 (70498) kompjuteri-i-oprema hdd-ssd-oprema ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd 6957303874989"
+    },
+    {
+      "listing_id": "KPF-000429",
+      "name": "Fiksni nosač za TV 13-43\", 25kg – Kettz STOL-10F",
+      "slug": "kettz-stol-10f-fiksni-tv-nosac",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "brand": "Kettz",
+      "sku": "STOL-10F",
+      "price_rsd": 399,
+      "img_thumb": "/images/products/kettz-stol-10f-fiksni-tv-nosac-01-thumb.webp",
+      "q_ascii": "fiksni nosac za tv 13-43\", 25kg – kettz stol-10f kettz stol-10f tv-i-video tv-nosaci kettz-stol-10f-fiksni-tv-nosac 8605054711777"
     }
   ]
 }

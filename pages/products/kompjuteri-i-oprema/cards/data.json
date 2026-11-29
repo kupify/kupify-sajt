@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 156,
+  "total_products": 157,
   "page_size": 18,
   "products": [
     {
@@ -431,6 +431,19 @@
       "brand": "UGREEN",
       "sku": "US221",
       "gtin13": "6957303857432"
+    },
+    {
+      "listing_id": "KPF-000428",
+      "name": "Eksterno kućište za 2.5\" SATA HDD/SSD, USB 3.1 – UGREEN US300 (70498)",
+      "price_rsd": 2999,
+      "slug": "ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd",
+      "category": "kompjuteri-i-oprema",
+      "group": "hdd-ssd-oprema",
+      "date_added_sort": "2026-11-29",
+      "img_thumb": "/images/products/ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd-01-thumb.webp",
+      "brand": "UGREEN",
+      "sku": "US300 (70498)",
+      "gtin13": "6957303874989"
     },
     {
       "listing_id": "KPF-000332",

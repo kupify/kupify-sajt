@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 115,
+  "total_products": 116,
   "page_size": 18,
   "products": [
     {
@@ -54,6 +54,19 @@
       "brand": "UGREEN",
       "sku": "CM489 40189",
       "gtin13": "6957303841899"
+    },
+    {
+      "listing_id": "KPF-000429",
+      "name": "Fiksni nosač za TV 13-43\", 25kg – Kettz STOL-10F",
+      "price_rsd": 399,
+      "slug": "kettz-stol-10f-fiksni-tv-nosac",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "date_added_sort": "2026-11-29",
+      "img_thumb": "/images/products/kettz-stol-10f-fiksni-tv-nosac-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "STOL-10F",
+      "gtin13": "8605054711777"
     },
     {
       "listing_id": "KPF-000069",
