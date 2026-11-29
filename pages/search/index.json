@@ -3152,7 +3152,7 @@
       "group": "kablovi-i-adapteri",
       "brand": "Ugreen",
       "sku": "AV161",
-      "price_rsd": 1199,
+      "price_rsd": 1399,
       "img_thumb": "/images/products/ugreen-av161-usb-c-na-3-5mm-audio-adapter-dac-01-thumb.webp",
       "q_ascii": "usb-c na 3.5mm audio adapter sa dac cipom – ugreen av161 ugreen av161 mobilni-telefoni-i-oprema kablovi-i-adapteri ugreen-av161-usb-c-na-3-5mm-audio-adapter-dac 6957303881543"
     },
@@ -5111,6 +5111,18 @@
       "price_rsd": 1099,
       "img_thumb": "/images/products/microlab-b15-led-zvucnici-01-thumb.webp",
       "q_ascii": "led rgb stereo zvucnici, usb, 3.5mm – microlab b15 microlab b15 audio-oprema zvucnici microlab-b15-led-zvucnici 6974229060418"
+    },
+    {
+      "listing_id": "KPF-000427",
+      "name": "Drveni stereo zvučnici za PC, 3.5mm, USB – Microlab B56",
+      "slug": "microlab-b56-drveni-pc-zvucnici",
+      "category": "kompjuteri-i-oprema",
+      "group": "zvucnici",
+      "brand": "Microlab",
+      "sku": "B56",
+      "price_rsd": 1799,
+      "img_thumb": "/images/products/microlab-b56-drveni-pc-zvucnici-01-thumb.webp",
+      "q_ascii": "drveni stereo zvucnici za pc, 3.5mm, usb – microlab b56 microlab b56 kompjuteri-i-oprema zvucnici microlab-b56-drveni-pc-zvucnici 6945198852083"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 155,
+  "total_products": 156,
   "page_size": 18,
   "products": [
     {
@@ -340,6 +340,19 @@
       "brand": "Cudy",
       "sku": "BU530",
       "gtin13": "6971690793913"
+    },
+    {
+      "listing_id": "KPF-000427",
+      "name": "Drveni stereo zvučnici za PC, 3.5mm, USB – Microlab B56",
+      "price_rsd": 1799,
+      "slug": "microlab-b56-drveni-pc-zvucnici",
+      "category": "kompjuteri-i-oprema",
+      "group": "zvucnici",
+      "date_added_sort": "2026-11-28",
+      "img_thumb": "/images/products/microlab-b56-drveni-pc-zvucnici-01-thumb.webp",
+      "brand": "Microlab",
+      "sku": "B56",
+      "gtin13": "6945198852083"
     },
     {
       "listing_id": "KPF-000089",
