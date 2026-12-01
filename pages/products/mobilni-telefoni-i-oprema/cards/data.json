@@ -1,6 +1,6 @@
 {
   "category": "mobilni-telefoni-i-oprema",
-  "total_products": 18,
+  "total_products": 19,
   "page_size": 18,
   "products": [
     {
@@ -108,6 +108,32 @@
       "gtin13": "6957303813858"
     },
     {
+      "listing_id": "KPF-000183",
+      "name": "Kabl USB-A na USB-C 3.0, 1.8m, 36W – Gembird CCP-USB3-AMCM-6",
+      "price_rsd": 499,
+      "slug": "gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl",
+      "category": "mobilni-telefoni-i-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-03-22",
+      "img_thumb": "/images/products/gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCP-USB3-AMCM-6",
+      "gtin13": "8716309086493"
+    },
+    {
+      "listing_id": "KPF-000431",
+      "name": "Kabl USB-A na USB-C 3.0, 1m, 36W – Gembird CCP-USB3-AMCM-1M",
+      "price_rsd": 379,
+      "slug": "gembird-ccp-usb3-amcm-1m-kabl-usb-a-na-usb-c",
+      "category": "mobilni-telefoni-i-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-11-30",
+      "img_thumb": "/images/products/gembird-ccp-usb3-amcm-1m-kabl-usb-a-na-usb-c-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCP-USB3-AMCM-1M",
+      "gtin13": "8716309086486"
+    },
+    {
       "listing_id": "KPF-000180",
       "name": "Stoni držač - sklopivo postolje za mobilni telefon – UGREEN LP106",
       "price_rsd": 699,
@@ -158,19 +184,6 @@
       "brand": "Gembird",
       "sku": "A-CM-3.5F-01",
       "gtin13": "8716309129732"
-    },
-    {
-      "listing_id": "KPF-000183",
-      "name": "USB-A na Type-C kabl 3.0 za telefon 1.8m 36W – Gembird CCP-USB3-AMCM-6",
-      "price_rsd": 499,
-      "slug": "gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl",
-      "category": "mobilni-telefoni-i-oprema",
-      "group": "kablovi-i-adapteri",
-      "date_added_sort": "2026-03-22",
-      "img_thumb": "/images/products/gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl-01-thumb.webp",
-      "brand": "Gembird",
-      "sku": "CCP-USB3-AMCM-6",
-      "gtin13": "8716309086493"
     },
     {
       "listing_id": "KPF-000200",

@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 157,
+  "total_products": 158,
   "page_size": 18,
   "products": [
     {
@@ -1600,6 +1600,19 @@
       "brand": "UGREEN",
       "sku": "CM219-50985",
       "gtin13": "6941876228515"
+    },
+    {
+      "listing_id": "KPF-000430",
+      "name": "USB 3.0 hub sa 4 porta – Cudy UH40A",
+      "price_rsd": 799,
+      "slug": "cudy-uh40a-usb-3-0-hub-4-porta",
+      "category": "kompjuteri-i-oprema",
+      "group": "usb-hubovi",
+      "date_added_sort": "2026-11-30",
+      "img_thumb": "/images/products/cudy-uh40a-usb-3-0-hub-4-porta-01-thumb.webp",
+      "brand": "Cudy",
+      "sku": "UH40A",
+      "gtin13": "6971690794057"
     },
     {
       "listing_id": "KPF-000186",

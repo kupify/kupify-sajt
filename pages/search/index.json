@@ -2186,7 +2186,7 @@
     },
     {
       "listing_id": "KPF-000183",
-      "name": "USB-A na Type-C kabl 3.0 za telefon 1.8m 36W – Gembird CCP-USB3-AMCM-6",
+      "name": "Kabl USB-A na USB-C 3.0, 1.8m, 36W – Gembird CCP-USB3-AMCM-6",
       "slug": "gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl",
       "category": "mobilni-telefoni-i-oprema",
       "group": "kablovi-i-adapteri",
@@ -2194,7 +2194,7 @@
       "sku": "CCP-USB3-AMCM-6",
       "price_rsd": 499,
       "img_thumb": "/images/products/gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl-01-thumb.webp",
-      "q_ascii": "usb-a na type-c kabl 3.0 za telefon 1.8m 36w – gembird ccp-usb3-amcm-6 gembird ccp-usb3-amcm-6 mobilni-telefoni-i-oprema kablovi-i-adapteri gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl 8716309086493"
+      "q_ascii": "kabl usb-a na usb-c 3.0, 1.8m, 36w – gembird ccp-usb3-amcm-6 gembird ccp-usb3-amcm-6 mobilni-telefoni-i-oprema kablovi-i-adapteri gembird-ccp-usb3-amcm-6-usb-a-usb-c-kabl 8716309086493"
     },
     {
       "listing_id": "KPF-000184",
@@ -5147,6 +5147,30 @@
       "price_rsd": 399,
       "img_thumb": "/images/products/kettz-stol-10f-fiksni-tv-nosac-01-thumb.webp",
       "q_ascii": "fiksni nosac za tv 13-43\", 25kg – kettz stol-10f kettz stol-10f tv-i-video tv-nosaci kettz-stol-10f-fiksni-tv-nosac 8605054711777"
+    },
+    {
+      "listing_id": "KPF-000430",
+      "name": "USB 3.0 hub sa 4 porta – Cudy UH40A",
+      "slug": "cudy-uh40a-usb-3-0-hub-4-porta",
+      "category": "kompjuteri-i-oprema",
+      "group": "usb-hubovi",
+      "brand": "Cudy",
+      "sku": "UH40A",
+      "price_rsd": 799,
+      "img_thumb": "/images/products/cudy-uh40a-usb-3-0-hub-4-porta-01-thumb.webp",
+      "q_ascii": "usb 3.0 hub sa 4 porta – cudy uh40a cudy uh40a kompjuteri-i-oprema usb-hubovi cudy-uh40a-usb-3-0-hub-4-porta 6971690794057"
+    },
+    {
+      "listing_id": "KPF-000431",
+      "name": "Kabl USB-A na USB-C 3.0, 1m, 36W – Gembird CCP-USB3-AMCM-1M",
+      "slug": "gembird-ccp-usb3-amcm-1m-kabl-usb-a-na-usb-c",
+      "category": "mobilni-telefoni-i-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCP-USB3-AMCM-1M",
+      "price_rsd": 379,
+      "img_thumb": "/images/products/gembird-ccp-usb3-amcm-1m-kabl-usb-a-na-usb-c-01-thumb.webp",
+      "q_ascii": "kabl usb-a na usb-c 3.0, 1m, 36w – gembird ccp-usb3-amcm-1m gembird ccp-usb3-amcm-1m mobilni-telefoni-i-oprema kablovi-i-adapteri gembird-ccp-usb3-amcm-1m-kabl-usb-a-na-usb-c 8716309086486"
     }
   ]
 }
