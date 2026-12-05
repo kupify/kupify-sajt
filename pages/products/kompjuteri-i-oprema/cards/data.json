@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 158,
+  "total_products": 160,
   "page_size": 18,
   "products": [
     {
@@ -1589,6 +1589,19 @@
       "gtin13": "8716309100823"
     },
     {
+      "listing_id": "KPF-000433",
+      "name": "USB 3.0 Hub sa 4 porta i kablom 1m – UGREEN CR113 (20291)",
+      "price_rsd": 1399,
+      "slug": "ugreen-cr113-usb-3-0-hub-4-porta-1m",
+      "category": "kompjuteri-i-oprema",
+      "group": "usb-hubovi",
+      "date_added_sort": "2026-12-05",
+      "img_thumb": "/images/products/ugreen-cr113-usb-3-0-hub-4-porta-1m-01-thumb.webp",
+      "brand": "UGREEN",
+      "sku": "CR113",
+      "gtin13": "6957303822911"
+    },
+    {
       "listing_id": "KPF-000185",
       "name": "USB 3.0 hub sa 4 porta i USB-C portom za napajanje – UGREEN CM219",
       "price_rsd": 1199,
@@ -1912,6 +1925,19 @@
       "brand": "MediaRange",
       "sku": "MR1955",
       "gtin13": "4260664871271"
+    },
+    {
+      "listing_id": "KPF-000434",
+      "name": "USB-C HUB sa HDMI, USB 3.0 i PD portom – Gembird A-CM-HDMIF-05",
+      "price_rsd": 1699,
+      "slug": "gembird-a-cm-hdmif-05-usb-c-hub-hdmi-usb-3-0-pd",
+      "category": "kompjuteri-i-oprema",
+      "group": "usb-hubovi",
+      "date_added_sort": "2026-12-05",
+      "img_thumb": "/images/products/gembird-a-cm-hdmif-05-usb-c-hub-hdmi-usb-3-0-pd-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "A-CM-HDMIF-05",
+      "gtin13": "8609282517842"
     },
     {
       "listing_id": "KPF-000346",
