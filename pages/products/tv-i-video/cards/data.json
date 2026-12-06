@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 116,
+  "total_products": 118,
   "page_size": 18,
   "products": [
     {
@@ -1301,6 +1301,32 @@
       "brand": "Kettz",
       "sku": "CER-55Z",
       "gtin13": "8605054711722"
+    },
+    {
+      "listing_id": "KPF-000437",
+      "name": "Zidni L nosač za antenu, 24cm – Falcom NJ24",
+      "price_rsd": 1799,
+      "slug": "falcom-nj24-zidni-l-nosac-za-antenu",
+      "category": "tv-i-video",
+      "group": "antene",
+      "date_added_sort": "2026-12-06",
+      "img_thumb": "/images/products/falcom-nj24-zidni-l-nosac-za-antenu-01-thumb.webp",
+      "brand": "Falcom",
+      "sku": "NJ24",
+      "gtin13": "8026549039433"
+    },
+    {
+      "listing_id": "KPF-000438",
+      "name": "Zidni L nosač za antenu, 26cm – Falcom NJ26",
+      "price_rsd": 1899,
+      "slug": "falcom-nj26-zidni-l-nosac-za-antenu",
+      "category": "tv-i-video",
+      "group": "antene",
+      "date_added_sort": "2026-12-06",
+      "img_thumb": "/images/products/falcom-nj26-zidni-l-nosac-za-antenu-01-thumb.webp",
+      "brand": "Falcom",
+      "sku": "NJ26",
+      "gtin13": "8026549039426"
     },
     {
       "listing_id": "KPF-000400",

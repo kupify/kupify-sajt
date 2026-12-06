@@ -5231,6 +5231,30 @@
       "price_rsd": 1899,
       "img_thumb": "/images/products/kettz-stol-120m-stoni-nosac-za-monitor-01-thumb.webp",
       "q_ascii": "stoni nosac - ruka za monitor 13-32\" – kettz stol-120m kettz stol-120m kompjuteri-i-oprema nosaci-za-monitore kettz-stol-120m-stoni-nosac-za-monitor 8605054711814"
+    },
+    {
+      "listing_id": "KPF-000437",
+      "name": "Zidni L nosač za antenu, 24cm – Falcom NJ24",
+      "slug": "falcom-nj24-zidni-l-nosac-za-antenu",
+      "category": "tv-i-video",
+      "group": "antene",
+      "brand": "Falcom",
+      "sku": "NJ24",
+      "price_rsd": 1799,
+      "img_thumb": "/images/products/falcom-nj24-zidni-l-nosac-za-antenu-01-thumb.webp",
+      "q_ascii": "zidni l nosac za antenu, 24cm – falcom nj24 falcom nj24 tv-i-video antene falcom-nj24-zidni-l-nosac-za-antenu 8026549039433"
+    },
+    {
+      "listing_id": "KPF-000438",
+      "name": "Zidni L nosač za antenu, 26cm – Falcom NJ26",
+      "slug": "falcom-nj26-zidni-l-nosac-za-antenu",
+      "category": "tv-i-video",
+      "group": "antene",
+      "brand": "Falcom",
+      "sku": "NJ26",
+      "price_rsd": 1899,
+      "img_thumb": "/images/products/falcom-nj26-zidni-l-nosac-za-antenu-01-thumb.webp",
+      "q_ascii": "zidni l nosac za antenu, 26cm – falcom nj26 falcom nj26 tv-i-video antene falcom-nj26-zidni-l-nosac-za-antenu 8026549039426"
     }
   ]
 }
