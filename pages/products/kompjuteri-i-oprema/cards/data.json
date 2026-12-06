@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 160,
+  "total_products": 162,
   "page_size": 18,
   "products": [
     {
@@ -1212,6 +1212,19 @@
       "gtin13": "8716309135412"
     },
     {
+      "listing_id": "KPF-000435",
+      "name": "Stoni nosač - ruka za 2 monitora 13-32\" – Kettz STOL-155M",
+      "price_rsd": 3299,
+      "slug": "kettz-stol-155m-stoni-nosac-za-2-monitora",
+      "category": "kompjuteri-i-oprema",
+      "group": "nosaci-za-monitore",
+      "date_added_sort": "2026-12-06",
+      "img_thumb": "/images/products/kettz-stol-155m-stoni-nosac-za-2-monitora-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "STOL-155M",
+      "gtin13": "8605054711821"
+    },
+    {
       "listing_id": "KPF-000140",
       "name": "Stoni nosač - ruka za 2 monitora 17-32\" – Gembird MA-D2-01",
       "price_rsd": 3199,
@@ -1249,6 +1262,19 @@
       "brand": "Kettz",
       "sku": "NM-K190",
       "gtin13": "8605054709569"
+    },
+    {
+      "listing_id": "KPF-000436",
+      "name": "Stoni nosač - ruka za monitor 13-32\" – Kettz STOL-120M",
+      "price_rsd": 1899,
+      "slug": "kettz-stol-120m-stoni-nosac-za-monitor",
+      "category": "kompjuteri-i-oprema",
+      "group": "nosaci-za-monitore",
+      "date_added_sort": "2026-12-06",
+      "img_thumb": "/images/products/kettz-stol-120m-stoni-nosac-za-monitor-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "STOL-120M",
+      "gtin13": "8605054711814"
     },
     {
       "listing_id": "KPF-000005",
