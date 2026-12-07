@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 162,
+  "total_products": 163,
   "page_size": 18,
   "products": [
     {
@@ -314,6 +314,19 @@
       "brand": "Gembird",
       "sku": "MUSW-6B-02-BG",
       "gtin13": "8716309121897"
+    },
+    {
+      "listing_id": "KPF-000439",
+      "name": "Bežični optički miš, 6 tastera, 800-1600 DPI – Gembird MUSW-6B-01",
+      "price_rsd": 599,
+      "slug": "gembird-musw-6b-01-bezicni-opticki-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "date_added_sort": "2026-12-07",
+      "img_thumb": "/images/products/gembird-musw-6b-01-bezicni-opticki-mis-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MUSW-6B-01",
+      "gtin13": "8716309103947"
     },
     {
       "listing_id": "KPF-000105",
