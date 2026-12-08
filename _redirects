@@ -73,6 +73,7 @@
 #Blog
 /pages/blog/blog-stranica-1.html /pages/blog/blog-vakuumski-drzac-za-tus-bez-busenja/ 301
 /pages/blog/blog-stranica-1 /pages/blog/blog-vakuumski-drzac-za-tus-bez-busenja/ 301
+/pages/blog/fizicka-zastita-prozora-za-decu/ /pages/blog/sigurnosna-bravica-reza-za-prozor/ 301
 
 #Greška u kategoriji
 /pages/products/kompjuteri-i-oprema/univerzalni-plafonski-nosac-za-projektor-gembird-cm-b-01/ /pages/products/tv-i-video/plafonski-nosac-projektora-gembird-cm-b-01/ 301
@@ -81,7 +82,6 @@
 
 # 2026-05-29 | URL migration | KPF-000122 | /pages/products/tv-i-video/zglobni-zidni-tv-nosac-kettz-tvn-5502/ -> /pages/products/tv-i-video/kettz-tvn-5502-zglobni-zidni-tv-nosac/
 /pages/products/tv-i-video/zglobni-zidni-tv-nosac-kettz-tvn-5502/ /pages/products/tv-i-video/kettz-tvn-5502-zglobni-zidni-tv-nosac/ 301
-
 
 # 2026-07-28 | URL migration | KPF-000069 | /pages/products/tv-i-video/fiksni-zidni-nosac-za-tv-gembird-wm-42f-05/ -> /pages/products/tv-i-video/gembird-wm-42f-05-fiksni-zidni-tv-nosac/
 /pages/products/tv-i-video/fiksni-zidni-nosac-za-tv-gembird-wm-42f-05/ /pages/products/tv-i-video/gembird-wm-42f-05-fiksni-zidni-tv-nosac/ 301
