@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 118,
+  "total_products": 120,
   "page_size": 18,
   "products": [
     {
@@ -563,6 +563,19 @@
       "gtin13": "8605054706711"
     },
     {
+      "listing_id": "KPF-000440",
+      "name": "Sobna antena sa pojačivačem 15dB – FALCOM ANT-206",
+      "price_rsd": 2699,
+      "slug": "falcom-ant-206-sobna-antena-sa-pojacivacem",
+      "category": "tv-i-video",
+      "group": "antene",
+      "date_added_sort": "2026-12-09",
+      "img_thumb": "/images/products/falcom-ant-206-sobna-antena-sa-pojacivacem-01-thumb.webp",
+      "brand": "Falcom",
+      "sku": "ANT-206",
+      "gtin13": "3856001016994"
+    },
+    {
       "listing_id": "KPF-000338",
       "name": "Sobna antena sa pojačivačem 28db – Falcom ANT-208",
       "price_rsd": 2699,
@@ -743,6 +756,19 @@
       "brand": "Gembird",
       "sku": "GMB-2814R",
       "gtin13": "9780111224199"
+    },
+    {
+      "listing_id": "KPF-000441",
+      "name": "Spoljna TV antena loga, 13dBi – Falcom ANT-310",
+      "price_rsd": 1299,
+      "slug": "falcom-ant-310-spoljna-tv-antena",
+      "category": "tv-i-video",
+      "group": "antene",
+      "date_added_sort": "2026-12-09",
+      "img_thumb": "/images/products/falcom-ant-310-spoljna-tv-antena-01-thumb.webp",
+      "brand": "Falcom",
+      "sku": "ANT-310",
+      "gtin13": "3856001017182"
     },
     {
       "listing_id": "KPF-000106",

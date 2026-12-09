@@ -5267,6 +5267,30 @@
       "price_rsd": 599,
       "img_thumb": "/images/products/gembird-musw-6b-01-bezicni-opticki-mis-01-thumb.webp",
       "q_ascii": "bezicni opticki mis, 6 tastera, 800-1600 dpi – gembird musw-6b-01 gembird musw-6b-01 kompjuteri-i-oprema misevi gembird-musw-6b-01-bezicni-opticki-mis 8716309103947"
+    },
+    {
+      "listing_id": "KPF-000440",
+      "name": "Sobna antena sa pojačivačem 15dB – FALCOM ANT-206",
+      "slug": "falcom-ant-206-sobna-antena-sa-pojacivacem",
+      "category": "tv-i-video",
+      "group": "antene",
+      "brand": "Falcom",
+      "sku": "ANT-206",
+      "price_rsd": 2699,
+      "img_thumb": "/images/products/falcom-ant-206-sobna-antena-sa-pojacivacem-01-thumb.webp",
+      "q_ascii": "sobna antena sa pojacivacem 15db – falcom ant-206 falcom ant-206 tv-i-video antene falcom-ant-206-sobna-antena-sa-pojacivacem 3856001016994"
+    },
+    {
+      "listing_id": "KPF-000441",
+      "name": "Spoljna TV antena loga, 13dBi – Falcom ANT-310",
+      "slug": "falcom-ant-310-spoljna-tv-antena",
+      "category": "tv-i-video",
+      "group": "antene",
+      "brand": "Falcom",
+      "sku": "ANT-310",
+      "price_rsd": 1299,
+      "img_thumb": "/images/products/falcom-ant-310-spoljna-tv-antena-01-thumb.webp",
+      "q_ascii": "spoljna tv antena loga, 13dbi – falcom ant-310 falcom ant-310 tv-i-video antene falcom-ant-310-spoljna-tv-antena 3856001017182"
     }
   ]
 }
