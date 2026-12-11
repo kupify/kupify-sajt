@@ -446,6 +446,9 @@
 (function () {
   "use strict";
 
+  const DEFAULT_SORT = "date-desc";
+  const SORT_KEYS = new Set([DEFAULT_SORT, "date-asc", "name-asc", "name-desc", "price-asc", "price-desc"]);
+
   // —— helpers ——
   const qs = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -454,13 +457,18 @@
     const v = u.searchParams.get(k);
     return v ?? d;
   };
-  const setParams = (obj) => {
+  const setParams = (obj, sort) => {
     const u = new URL(location.href);
     u.searchParams.delete("sort");
     Object.entries(obj).forEach(([k, v]) => {
       if (v == null || v === "" || v === 1) u.searchParams.delete(k);
       else u.searchParams.set(k, String(v));
     });
+    if (sort !== undefined) {
+      const hash = new URLSearchParams(u.hash.slice(1));
+      hash.set("sort", sort);
+      u.hash = hash.toString();
+    }
     history.pushState(Object.fromEntries(u.searchParams), "", u);
   };
   const hparam = (k, d = null) => {
@@ -470,16 +478,10 @@
     return v ?? d;
   };
 
-  const setHash = (obj) => {
-    const h = (location.hash || "").replace(/^#/, "");
-    const sp = new URLSearchParams(h);
-    Object.entries(obj).forEach(([k, v]) => {
-      if (v == null || v === "") sp.delete(k);
-      else sp.set(k, String(v));
-    });
-    const next = sp.toString();
-    location.hash = next ? `#${next}` : "";
-  };
+  function getSortFromURL() {
+    const sort = hparam("sort");
+    return SORT_KEYS.has(sort) ? sort : DEFAULT_SORT;
+  }
 
   // ADD: aria-busy helper za postojeći .products-grid (bez menjanja markupa)
   const getGrid = () => document.querySelector(".products-grid");
@@ -505,6 +507,20 @@
   function cmpName(a, b, dir = 1) {
     return dir * ((a.name || "").localeCompare(b.name || "", "sr", { sensitivity: "base" }));
   }
+  function dateAddedKey(product) {
+    const value = product.date_added_sort;
+    if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
+    const date = new Date(value);
+    return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value ? value : "";
+  }
+  function cmpDateAdded(a, b, dir) {
+    const av = dateAddedKey(a);
+    const bv = dateAddedKey(b);
+    if (av === bv) return cmpName(a, b);
+    if (!av) return 1;
+    if (!bv) return -1;
+    return dir * av.localeCompare(bv);
+  }
   function priceVal(p) {
     const v = Number(p.price_rsd);
     return Number.isFinite(v) ? v : null;
@@ -526,6 +542,8 @@
   function applySort(arr, sortKey) {
     const list = arr.slice();
     switch (sortKey) {
+      case DEFAULT_SORT: list.sort((a, b) => cmpDateAdded(a, b, -1)); break;
+      case "date-asc": list.sort((a, b) => cmpDateAdded(a, b, +1)); break;
       case "name-asc": list.sort((a, b) => cmpName(a, b, +1)); break;
       case "name-desc": list.sort((a, b) => cmpName(a, b, -1)); break;
       case "price-asc": list.sort(cmpPriceAsc); break;
@@ -626,12 +644,12 @@
       }
     }
     if (select) {
+      select.prepend(new Option("Najnovije", DEFAULT_SORT), new Option("Najstarije", "date-asc"));
       select.value = state.sort;
       select.addEventListener("change", () => {
         state.sort = select.value;
         state.currentPage = 1; // reset paginacije na promenu sorta
-        setParams({ page: 1 });
-        setHash({ sort: state.sort });
+        setParams({ page: 1 }, state.sort);
         update(state);
       });
     }
@@ -644,12 +662,12 @@
     const prevBtn = nav.querySelector('.pag-btn[data-action="prev"]');
     const nextBtn = nav.querySelector('.pag-btn[data-action="next"]');
     const pagesUl = nav.querySelector(".pag-pages");
+    const sortSelect = document.getElementById("sort-select");
 
     const goto = (n) => {
       if (n < 1 || n > state.totalPages) return;
       state.currentPage = n;
       setParams({ page: n });
-      setHash({ sort: state.sort });
       update(state);
     };
 
@@ -685,10 +703,14 @@
     // back/forward + sort u URL-u
     window.addEventListener("popstate", () => {
       const p = Number(param("page", "1")) || 1;
-      const s = hparam("sort", state.sort) || state.sort;
+      const s = getSortFromURL();
       let needs = false;
       if (p !== state.currentPage) { state.currentPage = p; needs = true; }
-      if (s !== state.sort) { state.sort = s; needs = true; }
+      if (s !== state.sort) {
+        state.sort = s;
+        if (sortSelect) sortSelect.value = s;
+        needs = true;
+      }
       if (needs) update(state, { scroll: false });
     });
   }
@@ -811,7 +833,7 @@
     // ako .products-grid ima data-group, stranica je zaključana na tu grupu
     const lockedGroup = grid.dataset.group || null;
 
-    const initialSort = hparam("sort", "name-asc"); // podrazumevano: naziv A–Š
+    const initialSort = getSortFromURL();
     const initialPage = Number(param("page", "1")) || 1;
 
     try {
