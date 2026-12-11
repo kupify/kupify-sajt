@@ -1,5 +1,6 @@
 lokalni-fajlovi/
 
+*.md
 *.log
 *.tmp
 .DS_Store
