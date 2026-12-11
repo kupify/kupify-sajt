@@ -473,8 +473,18 @@
     location.hash = next ? `#${next}` : "";
   }
 
-  document.addEventListener("DOMContentLoaded", async () => {
+  // Pretraga se pokreće tek kada je indeks uspešno učitan i pripremljen.
+  async function initializeSearch() {
+    const summary = qs("#search-summary");
+    const retry = qs("#search-retry");
+    const retryButton = retry?.querySelector("button");
     const sortSel = qs("#sort-select");
+
+    if (retryButton?.disabled) return;
+    if (retryButton) retryButton.disabled = true;
+    if (sortSel) sortSel.disabled = true;
+    if (summary) summary.textContent = "Učitavanje rezultata…";
+
     const pageSizeAttr = Number(qs("#paginator")?.getAttribute("data-items-per-page") || "18") || 18;
 
     // inicijalni parametri iz URL-a
@@ -484,29 +494,33 @@
 
     if (sortSel) sortSel.value = initialSort;
 
-    // učitaj indeks pretrage
-    let items = [];
+    let items;
     try {
-      const res = await fetch("/pages/search/index.json");
+      const res = await fetch("/pages/search/index.json", {
+        cache: retry?.hidden === false ? "reload" : "default"
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      items = Array.isArray(data.items) ? data.items : [];
+      if (!Array.isArray(data?.items)) throw new Error("Indeks pretrage nema listu proizvoda.");
+      items = data.items;
+
+      // Pripremi tokene pre nego što se indeks koristi za pretragu.
+      const tokenize = (s) => (s || "").replace(/[-_/]/g, " ").split(/\s+/).filter(Boolean);
+      for (const it of items) {
+        it._tokens = new Set(tokenize(it.q_ascii));
+        it._nameTokens = new Set(tokenize(norm(it.name)));
+        it._brandTokens = new Set(tokenize(norm(it.brand)));
+        it._slugTokens = new Set(tokenize(norm(it.slug)));
+        it._catTokens = new Set(tokenize(norm(it.category)));
+        it._groupTokens = new Set(tokenize(norm(it.group)));
+      }
     } catch (e) {
       console.error("Neuspešno učitavanje indeksa pretrage:", e);
-    }
-
-    // 🔹 Keširaj tokene za bržu pretragu
-    const tokenize = (s) => (s || "").replace(/[-_/]/g, " ").split(/\s+/).filter(Boolean);
-    for (const it of items) {
-
-      it._tokens = new Set(tokenize(it.q_ascii));
-
-      // keširaj field tokene
-      it._nameTokens = new Set(tokenize(norm(it.name)));
-      it._brandTokens = new Set(tokenize(norm(it.brand)));
-      it._slugTokens = new Set(tokenize(norm(it.slug)));
-      it._catTokens = new Set(tokenize(norm(it.category)));
-      it._groupTokens = new Set(tokenize(norm(it.group)));
+      if (summary) summary.textContent = "Pretraga trenutno nije dostupna.";
+      if (retry) retry.hidden = false;
+      if (retryButton) retryButton.disabled = false;
+      document.body.classList.remove("js-hidden");
+      return;
     }
 
     const state = {
@@ -769,6 +783,8 @@
 
     // Prvi render
     render();
+    if (retry) retry.hidden = true;
+    if (sortSel) sortSel.disabled = false;
 
     window.addEventListener("hashchange", () => {
       const s = getHashParam("sort", "relevance");
@@ -777,6 +793,11 @@
       if (sortSel) sortSel.value = s;
       render();
     });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    qs("#search-retry button")?.addEventListener("click", initializeSearch);
+    initializeSearch();
   });
 
 })();

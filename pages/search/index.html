@@ -45,7 +45,11 @@
         </select>
       </div>
 
-      <p id="search-summary" style="margin:.25rem 0 1rem;"></p>
+      <p id="search-summary" role="status" style="margin:.25rem 0 1rem;"></p>
+
+      <div id="search-retry" hidden>
+        <button type="button" class="btn-cta">Pokušaj ponovo</button>
+      </div>
 
       <section class="products-grid" aria-label="Rezultati">
         <!-- JS ubacuje kartice -->
@@ -55,7 +59,7 @@
     <nav id="paginator" class="paginator" aria-label="Paginacija" data-items-per-page="18">
       <button class="pag-btn" data-action="prev" aria-label="Prethodna stranica" disabled>&lt;</button>
       <ul class="pag-pages" role="list"></ul>
-      <button class="pag-btn" data-action="next" aria-label="Sledeća stranica">&gt;</button>
+      <button class="pag-btn" data-action="next" aria-label="Sledeća stranica" disabled>&gt;</button>
     </nav>
   </main>
 
