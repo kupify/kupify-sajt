@@ -644,7 +644,7 @@
       }
     }
     if (select) {
-      select.prepend(new Option("Najnovije", DEFAULT_SORT), new Option("Najstarije", "date-asc"));
+      select.prepend(new Option("Od najnovijeg", DEFAULT_SORT), new Option("Od najstarijeg", "date-asc"));
       select.value = state.sort;
       select.addEventListener("change", () => {
         state.sort = select.value;
