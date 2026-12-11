@@ -21,8 +21,6 @@ function loadGA() {
   }
 
   if (window.gtagLoaded) {
-    // GA je već tu -> samo obavezno upali evente
-    initAnalyticsEvents();
     return;
   }
 
@@ -44,18 +42,16 @@ function loadGA() {
     ad_storage: 'denied',          // ads ti ne trebaju -> ostavi denied
     analytics_storage: 'granted'
   });
+  gtag('js', new Date());
+  gtag('config', 'G-EBNDR2EZ07', { anonymize_ip: true, transport_type: 'beacon' });
 
   const s = document.createElement('script');
   s.src = 'https://www.googletagmanager.com/gtag/js?id=G-EBNDR2EZ07';
   s.async = true;
-  s.onload = function () {
-    gtag('js', new Date());
-    gtag('config', 'G-EBNDR2EZ07', { anonymize_ip: true, transport_type: 'beacon' });
-
-    // TEK SAD (kad postoji gtag + config) pali evente
-    initAnalyticsEvents();
-  };
   document.head.appendChild(s);
+
+  // Događaji čekaju u dataLayer-u dok se Google tag učitava.
+  initAnalyticsEvents();
 }
 
 // 2) Veži baner

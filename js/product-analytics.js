@@ -37,9 +37,7 @@ window.initProductAnalytics = function () {
   // 2) CTA: Viber klik
   const viberBtn = document.querySelector(".product-page-cta-button-1");
   if (viberBtn) {
-    viberBtn.addEventListener("click", function (e) {
-      e.preventDefault();
-
+    viberBtn.addEventListener("click", function () {
       gtag('event', 'cta_click', {
         cta: 'viber',
         page_section: 'product',
@@ -47,11 +45,7 @@ window.initProductAnalytics = function () {
         item_category: item.item_category,
         link_url: viberBtn.href
       });
-
-      setTimeout(() => {
-        window.location.href = viberBtn.href;
-      }, 200);
-    }, { once: true });
+    });
   }
 
   // 3) CTA: KP klik
