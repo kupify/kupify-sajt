@@ -1,5 +1,3 @@
-// cookie-banner.js
-
 // 0) helper: pozovi tvoje init funkcije za evente (ako postoje)
 function initAnalyticsEvents() {
   if (typeof window.initBlogAnalytics === 'function') {

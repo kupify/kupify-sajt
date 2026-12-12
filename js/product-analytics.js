@@ -1,4 +1,3 @@
-// /js/product-analytics.js
 window.initProductAnalytics = function () {
   "use strict";
 

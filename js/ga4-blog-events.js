@@ -1,4 +1,3 @@
-// /js/ga4-blog-events.js
 window.initBlogAnalytics = function () {
   "use strict";
 
