@@ -5291,6 +5291,54 @@
       "price_rsd": 1299,
       "img_thumb": "/images/products/falcom-ant-310-spoljna-tv-antena-01-thumb.webp",
       "q_ascii": "spoljna tv antena loga, 13dbi – falcom ant-310 falcom ant-310 tv-i-video antene falcom-ant-310-spoljna-tv-antena 3856001017182"
+    },
+    {
+      "listing_id": "KPF-000442",
+      "name": "Zglobni zidni nosač za TV 13-43\" do 20kg – Kettz TVN-5903",
+      "slug": "kettz-tvn-5903-zglobni-zidni-tv-nosac",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "brand": "Kettz",
+      "sku": "TVN-5903",
+      "price_rsd": 1469,
+      "img_thumb": "/images/products/kettz-tvn-5903-zglobni-zidni-tv-nosac-01-thumb.webp",
+      "q_ascii": "zglobni zidni nosac za tv 13-43\" do 20kg – kettz tvn-5903 kettz tvn-5903 tv-i-video tv-nosaci kettz-tvn-5903-zglobni-zidni-tv-nosac 8606018831135"
+    },
+    {
+      "listing_id": "KPF-000443",
+      "name": "USB-C bežični miš, 800-1600Dpi, nečujni – Gembird MUSW-4BSC-01",
+      "slug": "gembird-musw-4bsc-01-usb-c-bezicni-mis-necujni",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "brand": "Gembird",
+      "sku": "MUSW-4BSC-01",
+      "price_rsd": 699,
+      "img_thumb": "/images/products/gembird-musw-4bsc-01-usb-c-bezicni-mis-necujni-01-thumb.webp",
+      "q_ascii": "usb-c bezicni mis, 800-1600dpi, necujni – gembird musw-4bsc-01 gembird musw-4bsc-01 kompjuteri-i-oprema misevi gembird-musw-4bsc-01-usb-c-bezicni-mis-necujni 8716309119061"
+    },
+    {
+      "listing_id": "KPF-000444",
+      "name": "RGB svetleći USB optički miš 1200-3600Dpi – Gembird MUS-6B-02",
+      "slug": "gembird-mus-6b-02-opticki-mis-usb",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "brand": "Gembird",
+      "sku": "MUS-6B-02",
+      "price_rsd": 799,
+      "img_thumb": "/images/products/gembird-mus-6b-02-opticki-mis-usb-01-thumb.webp",
+      "q_ascii": "rgb svetleci usb opticki mis 1200-3600dpi – gembird mus-6b-02 gembird mus-6b-02 kompjuteri-i-oprema misevi gembird-mus-6b-02-opticki-mis-usb 8716309121804"
+    },
+    {
+      "listing_id": "KPF-000445",
+      "name": "USB laserski miš, G-Laser, 800-2400Dpi – Gembird MUS-GU-02",
+      "slug": "gembird-mus-gu-02-usb-laserski-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "brand": "Gembird",
+      "sku": "MUS-GU-02",
+      "price_rsd": 799,
+      "img_thumb": "/images/products/gembird-mus-gu-02-usb-laserski-mis-01-thumb.webp",
+      "q_ascii": "usb laserski mis, g-laser, 800-2400dpi – gembird mus-gu-02 gembird mus-gu-02 kompjuteri-i-oprema misevi gembird-mus-gu-02-usb-laserski-mis 8716309117692"
     }
   ]
 }

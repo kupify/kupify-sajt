@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 120,
+  "total_products": 121,
   "page_size": 18,
   "products": [
     {
@@ -1106,6 +1106,19 @@
       "brand": "Gembird",
       "sku": "WM-75ST-02",
       "gtin13": "8716309127363"
+    },
+    {
+      "listing_id": "KPF-000442",
+      "name": "Zglobni zidni nosač za TV 13-43\" do 20kg – Kettz TVN-5903",
+      "price_rsd": 1469,
+      "slug": "kettz-tvn-5903-zglobni-zidni-tv-nosac",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "date_added_sort": "2026-12-12",
+      "img_thumb": "/images/products/kettz-tvn-5903-zglobni-zidni-tv-nosac-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "TVN-5903",
+      "gtin13": "8606018831135"
     },
     {
       "listing_id": "KPF-000004",
