@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 166,
+  "total_products": 168,
   "page_size": 18,
   "products": [
     {
@@ -275,6 +275,19 @@
       "brand": "Gembird",
       "sku": "KPD-W-02",
       "gtin13": "8716309124935"
+    },
+    {
+      "listing_id": "KPF-000447",
+      "name": "Bežični Bluetooth miš, 800-1600Dpi – Gembird MUSWB-6B-01",
+      "price_rsd": 799,
+      "slug": "gembird-muswb-6b-01-bezicni-bluetooth-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "date_added_sort": "2026-12-13",
+      "img_thumb": "/images/products/gembird-muswb-6b-01-bezicni-bluetooth-mis-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MUSWB-6B-01",
+      "gtin13": "8716309103916"
     },
     {
       "listing_id": "KPF-000001",
@@ -1068,6 +1081,19 @@
       "brand": "A4Tech",
       "sku": "R36 ULTRA",
       "gtin13": "4711422001198"
+    },
+    {
+      "listing_id": "KPF-000446",
+      "name": "RGB gejmerski miš, 800-7200Dpi – Gembird MUSG-RAGNAR-RX400",
+      "price_rsd": 1299,
+      "slug": "gembird-musg-ragnar-rx400-gejmerski-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "date_added_sort": "2026-12-13",
+      "img_thumb": "/images/products/gembird-musg-ragnar-rx400-gejmerski-mis-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MUSG-RAGNAR-RX400",
+      "gtin13": "8716309121309"
     },
     {
       "listing_id": "KPF-000444",
