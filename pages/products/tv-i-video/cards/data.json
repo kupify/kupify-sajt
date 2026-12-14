@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 121,
+  "total_products": 122,
   "page_size": 18,
   "products": [
     {
@@ -223,6 +223,19 @@
       "brand": "Gembird",
       "sku": "CC-HDMI8K-2M",
       "gtin13": "8716309114448"
+    },
+    {
+      "listing_id": "KPF-000448",
+      "name": "HDMI na VGA adapter sa audio izlazom i napajanjem – Gembird A-HDMI-VGA-Mini",
+      "price_rsd": 529,
+      "slug": "gembird-a-hdmi-vga-mini-adapter",
+      "category": "tv-i-video",
+      "group": "hdmi-adapteri",
+      "date_added_sort": "2026-12-14",
+      "img_thumb": "/images/products/gembird-a-hdmi-vga-mini-adapter-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "A-HDMI-VGA-Mini",
+      "gtin13": "9787270320243"
     },
     {
       "listing_id": "KPF-000196",

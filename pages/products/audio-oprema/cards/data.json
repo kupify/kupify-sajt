@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 24,
+  "total_products": 25,
   "page_size": 18,
   "products": [
     {
@@ -274,6 +274,19 @@
       "brand": "UGREEN",
       "sku": "CM564",
       "gtin13": "6957303894161"
+    },
+    {
+      "listing_id": "KPF-000449",
+      "name": "USB Gejmerske slušalice sa mikrofonom, 7.1 Surround – A4Tech Bloody A4-G525",
+      "price_rsd": 2999,
+      "slug": "a4tech-bloody-a4-g525-gejmerske-slusalice",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-12-14",
+      "img_thumb": "/images/products/a4tech-bloody-a4-g525-gejmerske-slusalice-01-thumb.webp",
+      "brand": "A4Tech",
+      "sku": "Bloody A4-G525",
+      "gtin13": "4711421946667"
     },
     {
       "listing_id": "KPF-000412",
