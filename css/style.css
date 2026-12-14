@@ -132,7 +132,7 @@ select:focus-visible {
 }
 
 header {
-    background-color: #123B40;
+    background-color: #0D2C30;
     padding: 1.25rem 0;
     box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.05);
     transition: box-shadow 0.4s ease, background-color 0.4s ease;
@@ -146,7 +146,7 @@ header {
     transform: translateX(-50%);
     width: 100%;
     max-width: 75rem;
-    background-color: #123B40;
+    background-color: #0D2C30;
     z-index: 10000;
     display: flex;
     justify-content: center;
@@ -427,7 +427,7 @@ html {
     right: 0;
     z-index: 9999;
     /* odmah ispod nav-a */
-    background-color: #123B40;
+    background-color: #0D2C30;
     box-shadow: 0 0.125rem 0.4rem rgba(0, 0, 0, 0.08);
     border-top: none;
     margin-top: 0;
