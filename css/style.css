@@ -22,11 +22,11 @@ body.js-ready {
 /* Globalna podešavanja tekstualnih lista */
 
 :is(ul, ol):not(nav *, footer *) {
-  padding-inline-start: 1.25rem;
+    padding-inline-start: 1.25rem;
 }
 
-:is(ul, ol):not(nav *, footer *) > li + li {
-  margin-top: 0.4rem;
+:is(ul, ol):not(nav *, footer *)>li+li {
+    margin-top: 0.4rem;
 }
 
 /* ─────────────────────────────
@@ -132,7 +132,7 @@ select:focus-visible {
 }
 
 header {
-    background-color: #fff;
+    background-color: #123B40;
     padding: 1.25rem 0;
     box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.05);
     transition: box-shadow 0.4s ease, background-color 0.4s ease;
@@ -146,7 +146,7 @@ header {
     transform: translateX(-50%);
     width: 100%;
     max-width: 75rem;
-    background-color: #fff;
+    background-color: #123B40;
     z-index: 10000;
     display: flex;
     justify-content: center;
@@ -214,6 +214,7 @@ header {
     font-weight: 700;
     font-size: 1.7rem;
     text-align: left;
+    color: #f9f9f9;
 }
 
 .site-subtitle {
@@ -225,7 +226,7 @@ header {
     color: rgb(var(--text-mid));
     animation: fadeIn 3s ease forwards;
     text-align: left;
-
+    color: #f9f9f9;
 }
 
 .header-nav {
@@ -238,8 +239,7 @@ header {
     display: inline-block;
     padding: 0.5rem 0.625rem;
     font-size: 0.9rem;
-    background-color: transparent;
-    color: rgb(var(--text-dark));
+    background-color: transparent;  
     border: 0 solid rgba(0, 0, 0, 0.1);
     border-radius: 0.375rem;
     text-decoration: none;
@@ -248,6 +248,7 @@ header {
     box-sizing: border-box;
     white-space: nowrap;
     /* da tekst ne prelazi u novi red unutar dugmeta */
+    color: #f9f9f9;
 }
 
 .nav-button:hover {
@@ -406,7 +407,7 @@ html {
     font-size: 0.9rem;
     border-radius: 0.4rem;
     border: 1px solid rgba(var(--brand-teal), 0.8);
-    background: transparent;
+    background: #f9f9f9;
     color: rgb(var(--brand-teal));
     cursor: pointer;
     transition: all 0.2s ease;
@@ -426,7 +427,7 @@ html {
     right: 0;
     z-index: 9999;
     /* odmah ispod nav-a */
-    background-color: #fff;
+    background-color: #123B40;
     box-shadow: 0 0.125rem 0.4rem rgba(0, 0, 0, 0.08);
     border-top: none;
     margin-top: 0;
@@ -1016,7 +1017,7 @@ div.tekst-lista {
 }
 
 .blog-related-link img {
-     width: 150px;
+    width: 150px;
     height: 150px;
     object-fit: contain;
     display: block;
@@ -1097,13 +1098,14 @@ div.tekst-lista {
     }
 
     .blog-related-products h2 {
-    margin-bottom: 1.5rem;
-    font-size: 1rem;
-    line-height: 1.3;
-    text-align: center;
-}
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.3;
+        text-align: center;
+    }
 
 }
+
 @media (hover: none) {
     .blog-related-link {
         -webkit-tap-highlight-color: rgba(var(--brand-teal), 0.08);
@@ -1207,7 +1209,7 @@ div.tekst-lista {
 }
 
 .share-icon {
-  width: 16px;
+    width: 16px;
     height: 16px;
     display: block;
     opacity: 0.75;
@@ -1714,8 +1716,8 @@ div.tekst-lista {
 
     .share-icon {
         width: 15px;
-    height: 15px;
-    display: block;
+        height: 15px;
+        display: block;
     }
 
     .share-text {
@@ -1833,10 +1835,10 @@ div.tekst-lista {
     }
 
     .cta-phone a {
-    text-decoration: none;
-    font-weight: 700;
-    color: rgb(var(--text-dark), 0.7);
-}
+        text-decoration: none;
+        font-weight: 700;
+        color: rgb(var(--text-dark), 0.7);
+    }
 
     .product-page-gallery .main-image {
         gap: 0px;
@@ -2524,14 +2526,14 @@ footer {
     text-decoration: none;
     border: 0;
     box-shadow: inset 0 0 0 .12rem rgb(var(--brand-teal)),
-                0 .15rem .35rem rgba(0, 0, 0, .05);
+        0 .15rem .35rem rgba(0, 0, 0, .05);
     transition: background .25s ease, box-shadow .25s ease;
 }
 
 .btn-cta:hover {
     background: rgb(var(--brand-teal));
     box-shadow: inset 0 0 0 .12rem rgb(var(--brand-teal)),
-                0 .25rem .45rem rgba(0, 0, 0, .1);
+        0 .25rem .45rem rgba(0, 0, 0, .1);
 }
 
 .btn-cta:focus-visible {
@@ -2870,6 +2872,7 @@ footer {
     white-space: normal;
     /* sprečava da naslovi "pobegnu" van širine kartice */
 }
+
 /* PATCH ZA BLOG KARTICE */
 .blog-card .product-title {
     font-size: 0.87rem;
