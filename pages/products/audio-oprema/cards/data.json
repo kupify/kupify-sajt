@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 25,
+  "total_products": 26,
   "page_size": 18,
   "products": [
     {
@@ -92,6 +92,19 @@
       "brand": "Microlab",
       "sku": "M280BT",
       "gtin13": "6945198857330"
+    },
+    {
+      "listing_id": "KPF-000451",
+      "name": "Gejmerske slušalice sa mikrofonom – A4Tech Fstyler FH200i",
+      "price_rsd": 1699,
+      "slug": "a4tech-fh200i-gejmerske-slusalice-sa-mikrofonom",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-12-15",
+      "img_thumb": "/images/products/a4tech-fh200i-gejmerske-slusalice-sa-mikrofonom-01-thumb.webp",
+      "brand": "A4Tech",
+      "sku": "FH200i",
+      "gtin13": "4711421956956"
     },
     {
       "listing_id": "KPF-000425",

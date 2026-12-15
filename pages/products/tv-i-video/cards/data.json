@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 122,
+  "total_products": 123,
   "page_size": 18,
   "products": [
     {
@@ -1002,6 +1002,19 @@
       "brand": "Gembird",
       "sku": "TVS-D70F-01",
       "gtin13": "8716309135122"
+    },
+    {
+      "listing_id": "KPF-000450",
+      "name": "Univerzalni daljinski upravljač za 4 uređaja – SUPERIOR 4:1 FREEDOM black",
+      "price_rsd": 1499,
+      "slug": "superior-4-1-freedom-univerzalni-daljinski-upravljac-za-4-uredjaja",
+      "category": "tv-i-video",
+      "group": "daljinski-upravljaci",
+      "date_added_sort": "2026-12-15",
+      "img_thumb": "/images/products/superior-4-1-freedom-univerzalni-daljinski-upravljac-za-4-uredjaja-01-thumb.webp",
+      "brand": "Superior",
+      "sku": "SUPTUB003",
+      "gtin13": "8054242080124"
     },
     {
       "listing_id": "KPF-000066",

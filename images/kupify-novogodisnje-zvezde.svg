@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+  <defs>
+    <!-- Four-point star with gently curved sides. -->
+    <path id="spark" d="M0-12 Q1.8-1.8 12 0 Q1.8 1.8 0 12 Q-1.8 1.8-12 0 Q-1.8-1.8 0-12Z"/>
+    <!-- Simple five-point star. -->
+    <path id="star" d="M0-12 3.1-4.2 11.4-3.7 5 1.6 7.1 9.7 0 5.2-7.1 9.7-5 1.6-11.4-3.7-3.1-4.2Z"/>
+  </defs>
+  <g fill="#D4AF37">
+    <use href="#spark" transform="translate(29 32) scale(1.15)" opacity=".25"/>
+    <use href="#star" transform="translate(137 19) rotate(14) scale(.44)" opacity=".18"/>
+    <use href="#spark" transform="translate(229 49) scale(.65)" opacity=".22"/>
+    <use href="#star" transform="translate(322 24) rotate(-12) scale(.83)" opacity=".22"/>
+    <use href="#star" transform="translate(82 101) rotate(13) scale(.72)" opacity=".22"/>
+    <use href="#spark" transform="translate(174 86) scale(.37)" opacity=".25"/>
+    <use href="#spark" transform="translate(335 121) scale(.44)" opacity=".20"/>
+    <use href="#star" transform="translate(250 157) rotate(18) scale(1.04)" opacity=".25"/>
+    <use href="#spark" transform="translate(120 169) scale(.86)" opacity=".22"/>
+    <use href="#star" transform="translate(15 156) rotate(-10) scale(.38)" opacity=".20"/>
+  </g>
+  <g fill="#E8D5A0">
+    <use href="#spark" transform="translate(281 93) scale(.35)" opacity=".24"/>
+    <use href="#spark" transform="translate(193 181) scale(.25)" opacity=".18"/>
+    <use href="#spark" transform="translate(55 180) scale(.27)" opacity=".22"/>
+    <circle cx="107" cy="55" r="1.1" opacity=".20"/>
+    <circle cx="209" cy="115" r="1" opacity=".18"/>
+    <circle cx="310" cy="177" r="1.25" opacity=".20"/>
+  </g>
+</svg>
