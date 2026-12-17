@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 26,
+  "total_products": 28,
   "page_size": 18,
   "products": [
     {
@@ -55,6 +55,19 @@
       "gtin13": "8716309105842"
     },
     {
+      "listing_id": "KPF-000453",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 1.5m – Gembird CCA-458-1.5M",
+      "price_rsd": 149,
+      "slug": "gembird-cca-458-1-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-17",
+      "img_thumb": "/images/products/gembird-cca-458-1-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-458-1.5M",
+      "gtin13": "8716309024532"
+    },
+    {
       "listing_id": "KPF-000224",
       "name": "Audio razdelnik stereo 3.5mm muški na 2 ženska - kabl 10 cm – Gembird CCA-415W",
       "price_rsd": 149,
@@ -92,6 +105,19 @@
       "brand": "Microlab",
       "sku": "M280BT",
       "gtin13": "6945198857330"
+    },
+    {
+      "listing_id": "KPF-000454",
+      "name": "Bluetooth zvučnik sa FM, USB, microSD, AUX, LED – Gembird SPK-BT-LED-07",
+      "price_rsd": 1699,
+      "slug": "gembird-spk-bt-led-07-bluetooth-zvucnik",
+      "category": "audio-oprema",
+      "group": "zvucnici",
+      "date_added_sort": "2026-12-17",
+      "img_thumb": "/images/products/gembird-spk-bt-led-07-bluetooth-zvucnik-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "SPK-BT-LED-07",
+      "gtin13": "8716309131988"
     },
     {
       "listing_id": "KPF-000451",

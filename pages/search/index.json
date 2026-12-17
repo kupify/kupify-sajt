@@ -5411,6 +5411,42 @@
       "price_rsd": 1699,
       "img_thumb": "/images/products/a4tech-fh200i-gejmerske-slusalice-sa-mikrofonom-01-thumb.webp",
       "q_ascii": "gejmerske slusalice sa mikrofonom – a4tech fstyler fh200i a4tech fh200i audio-oprema slusalice a4tech-fh200i-gejmerske-slusalice-sa-mikrofonom 4711421956956"
+    },
+    {
+      "listing_id": "KPF-000452",
+      "name": "Ručke za sklekove – Body Sculpture BB-632C-B",
+      "slug": "body-sculpture-bb-632c-b-rucke-za-sklekove",
+      "category": "sport-razonoda-i-zabava",
+      "group": "sportski-rekviziti",
+      "brand": "Body Sculpture",
+      "sku": "BB-632C-B",
+      "price_rsd": 1199,
+      "img_thumb": "/images/products/body-sculpture-bb-632c-b-rucke-za-sklekove-01-thumb.webp",
+      "q_ascii": "rucke za sklekove – body sculpture bb-632c-b body sculpture bb-632c-b sport-razonoda-i-zabava sportski-rekviziti body-sculpture-bb-632c-b-rucke-za-sklekove"
+    },
+    {
+      "listing_id": "KPF-000453",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 1.5m – Gembird CCA-458-1.5M",
+      "slug": "gembird-cca-458-1-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-458-1.5M",
+      "price_rsd": 149,
+      "img_thumb": "/images/products/gembird-cca-458-1-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "q_ascii": "audio kabl 3.5mm na 2 rca cinca, muski, 1.5m – gembird cca-458-1.5m gembird cca-458-1.5m audio-oprema kablovi-i-adapteri gembird-cca-458-1-5m-audio-kabl-3-5mm-na-2-rca 8716309024532"
+    },
+    {
+      "listing_id": "KPF-000454",
+      "name": "Bluetooth zvučnik sa FM, USB, microSD, AUX, LED – Gembird SPK-BT-LED-07",
+      "slug": "gembird-spk-bt-led-07-bluetooth-zvucnik",
+      "category": "audio-oprema",
+      "group": "zvucnici",
+      "brand": "Gembird",
+      "sku": "SPK-BT-LED-07",
+      "price_rsd": 1699,
+      "img_thumb": "/images/products/gembird-spk-bt-led-07-bluetooth-zvucnik-01-thumb.webp",
+      "q_ascii": "bluetooth zvucnik sa fm, usb, microsd, aux, led – gembird spk-bt-led-07 gembird spk-bt-led-07 audio-oprema zvucnici gembird-spk-bt-led-07-bluetooth-zvucnik 8716309131988"
     }
   ]
 }
