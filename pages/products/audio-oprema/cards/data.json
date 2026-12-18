@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 28,
+  "total_products": 31,
   "page_size": 18,
   "products": [
     {
@@ -66,6 +66,45 @@
       "brand": "Gembird",
       "sku": "CCA-458-1.5M",
       "gtin13": "8716309024532"
+    },
+    {
+      "listing_id": "KPF-000456",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 2.5m – Gembird CCA-458-2.5M",
+      "price_rsd": 169,
+      "slug": "gembird-cca-458-2-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-18",
+      "img_thumb": "/images/products/gembird-cca-458-2-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-458-2.5M",
+      "gtin13": "8716309024860"
+    },
+    {
+      "listing_id": "KPF-000457",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 5m – Gembird CCA-458-5M",
+      "price_rsd": 229,
+      "slug": "gembird-cca-458-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-18",
+      "img_thumb": "/images/products/gembird-cca-458-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-458-5M",
+      "gtin13": "8716309025928"
+    },
+    {
+      "listing_id": "KPF-000455",
+      "name": "Audio kabl 3.5mm ženski na 2 RCA činča muška, 1m – Ugreen AV102",
+      "price_rsd": 549,
+      "slug": "ugreen-av102-audio-kabl-3-5mm-zenski-na-2-rca-muska",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-18",
+      "img_thumb": "/images/products/ugreen-av102-audio-kabl-3-5mm-zenski-na-2-rca-muska-01-thumb.webp",
+      "brand": "Ugreen",
+      "sku": "AV102",
+      "gtin13": "6957303815883"
     },
     {
       "listing_id": "KPF-000224",

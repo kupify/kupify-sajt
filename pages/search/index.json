@@ -3908,7 +3908,7 @@
       "group": "tv-nosaci",
       "brand": "Superior",
       "sku": "SUPSTV019",
-      "price_rsd": 4699,
+      "price_rsd": 3799,
       "img_thumb": "/images/products/superior-supstv019-stono-tv-postolje-01-thumb.webp",
       "q_ascii": "stono postolje - stalak za tv 23-43\" – superior supstv019 superior supstv019 tv-i-video tv-nosaci superior-supstv019-stono-tv-postolje 8054242081459"
     },
@@ -3944,7 +3944,7 @@
       "group": "tv-nosaci",
       "brand": "Superior",
       "sku": "SUPSTV018",
-      "price_rsd": 4399,
+      "price_rsd": 3299,
       "img_thumb": "/images/products/superior-supstv018-univerzalne-tv-nogice-01-thumb.webp",
       "q_ascii": "univerzalne nogice za tv 23-70\" do 50kg – superior supstv018 superior supstv018 tv-i-video tv-nosaci superior-supstv018-univerzalne-tv-nogice 8054242081282"
     },
@@ -5447,6 +5447,42 @@
       "price_rsd": 1699,
       "img_thumb": "/images/products/gembird-spk-bt-led-07-bluetooth-zvucnik-01-thumb.webp",
       "q_ascii": "bluetooth zvucnik sa fm, usb, microsd, aux, led – gembird spk-bt-led-07 gembird spk-bt-led-07 audio-oprema zvucnici gembird-spk-bt-led-07-bluetooth-zvucnik 8716309131988"
+    },
+    {
+      "listing_id": "KPF-000455",
+      "name": "Audio kabl 3.5mm ženski na 2 RCA činča muška, 1m – Ugreen AV102",
+      "slug": "ugreen-av102-audio-kabl-3-5mm-zenski-na-2-rca-muska",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Ugreen",
+      "sku": "AV102",
+      "price_rsd": 549,
+      "img_thumb": "/images/products/ugreen-av102-audio-kabl-3-5mm-zenski-na-2-rca-muska-01-thumb.webp",
+      "q_ascii": "audio kabl 3.5mm zenski na 2 rca cinca muska, 1m – ugreen av102 ugreen av102 audio-oprema kablovi-i-adapteri ugreen-av102-audio-kabl-3-5mm-zenski-na-2-rca-muska 6957303815883"
+    },
+    {
+      "listing_id": "KPF-000456",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 2.5m – Gembird CCA-458-2.5M",
+      "slug": "gembird-cca-458-2-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-458-2.5M",
+      "price_rsd": 169,
+      "img_thumb": "/images/products/gembird-cca-458-2-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "q_ascii": "audio kabl 3.5mm na 2 rca cinca, muski, 2.5m – gembird cca-458-2.5m gembird cca-458-2.5m audio-oprema kablovi-i-adapteri gembird-cca-458-2-5m-audio-kabl-3-5mm-na-2-rca 8716309024860"
+    },
+    {
+      "listing_id": "KPF-000457",
+      "name": "Audio kabl 3.5mm na 2 RCA činča, muški, 5m – Gembird CCA-458-5M",
+      "slug": "gembird-cca-458-5m-audio-kabl-3-5mm-na-2-rca",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-458-5M",
+      "price_rsd": 229,
+      "img_thumb": "/images/products/gembird-cca-458-5m-audio-kabl-3-5mm-na-2-rca-01-thumb.webp",
+      "q_ascii": "audio kabl 3.5mm na 2 rca cinca, muski, 5m – gembird cca-458-5m gembird cca-458-5m audio-oprema kablovi-i-adapteri gembird-cca-458-5m-audio-kabl-3-5mm-na-2-rca 8716309025928"
     }
   ]
 }
