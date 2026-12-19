@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 31,
+  "total_products": 32,
   "page_size": 18,
   "products": [
     {
@@ -170,6 +170,19 @@
       "brand": "A4Tech",
       "sku": "FH200i",
       "gtin13": "4711421956956"
+    },
+    {
+      "listing_id": "KPF-000459",
+      "name": "Kondenzatorski mikrofon sa stalkom, 3.5mm – Gembird MIC-D-04",
+      "price_rsd": 769,
+      "slug": "gembird-mic-d-04-kondenzatorski-mikrofon-sa-stalkom",
+      "category": "audio-oprema",
+      "group": "mikrofoni",
+      "date_added_sort": "2026-12-19",
+      "img_thumb": "/images/products/gembird-mic-d-04-kondenzatorski-mikrofon-sa-stalkom-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MIC-D-04",
+      "gtin13": "8716309117197"
     },
     {
       "listing_id": "KPF-000425",

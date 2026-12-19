@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 168,
+  "total_products": 169,
   "page_size": 18,
   "products": [
     {
@@ -1357,7 +1357,7 @@
     {
       "listing_id": "KPF-000050",
       "name": "Stoni nosač - ruka za monitor 17-32“ sa gasnom oprugom – Gembird MA-DA1-04",
-      "price_rsd": 2999,
+      "price_rsd": 3699,
       "slug": "podesivi-stoni-nosac-za-monitor-17-32-inca-gembird-ma-da1-04",
       "category": "kompjuteri-i-oprema",
       "group": "nosaci-za-monitore",
@@ -1951,6 +1951,19 @@
       "brand": "Gembird",
       "sku": "MUS-GU-02",
       "gtin13": "8716309117692"
+    },
+    {
+      "listing_id": "KPF-000458",
+      "name": "USB optički miš, 400-1600 DPI, 6 tastera – Gembird MUS-6B-01",
+      "price_rsd": 439,
+      "slug": "gembird-mus-6b-01-usb-opticki-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "date_added_sort": "2026-12-19",
+      "img_thumb": "/images/products/gembird-mus-6b-01-usb-opticki-mis-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MUS-6B-01",
+      "gtin13": "8716309104296"
     },
     {
       "listing_id": "KPF-000392",
