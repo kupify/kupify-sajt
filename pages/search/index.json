@@ -5507,6 +5507,42 @@
       "price_rsd": 769,
       "img_thumb": "/images/products/gembird-mic-d-04-kondenzatorski-mikrofon-sa-stalkom-01-thumb.webp",
       "q_ascii": "kondenzatorski mikrofon sa stalkom, 3.5mm – gembird mic-d-04 gembird mic-d-04 audio-oprema mikrofoni gembird-mic-d-04-kondenzatorski-mikrofon-sa-stalkom 8716309117197"
+    },
+    {
+      "listing_id": "KPF-000460",
+      "name": "Bežični ergonomski vertikalni miš, 800-1600 DPI – Gembird MUSW-ERGO-01",
+      "slug": "gembird-musw-ergo-01-bezicni-ergonomski-vertikalni-mis",
+      "category": "kompjuteri-i-oprema",
+      "group": "misevi",
+      "brand": "Gembird",
+      "sku": "MUSW-ERGO-01",
+      "price_rsd": 1299,
+      "img_thumb": "/images/products/gembird-musw-ergo-01-bezicni-ergonomski-vertikalni-mis-01-thumb.webp",
+      "q_ascii": "bezicni ergonomski vertikalni mis, 800-1600 dpi – gembird musw-ergo-01 gembird musw-ergo-01 kompjuteri-i-oprema misevi gembird-musw-ergo-01-bezicni-ergonomski-vertikalni-mis 8716309104876"
+    },
+    {
+      "listing_id": "KPF-000461",
+      "name": "Audio kabl 3.5mm muško - muški, 1m – Kettz AUX-69",
+      "slug": "kettz-aux-69-audio-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Kettz",
+      "sku": "AUX-69",
+      "price_rsd": 119,
+      "img_thumb": "/images/products/kettz-aux-69-audio-kabl-3-5mm-muski-01-thumb.webp",
+      "q_ascii": "audio kabl 3.5mm musko - muski, 1m – kettz aux-69 kettz aux-69 audio-oprema kablovi-i-adapteri kettz-aux-69-audio-kabl-3-5mm-muski 8606018831753"
+    },
+    {
+      "listing_id": "KPF-000462",
+      "name": "USB 3.0 čitač memorijskih kartica SD / micro SD – Ugreen CR127",
+      "slug": "ugreen-cr127-usb-3-0-citac-memorijskih-kartica",
+      "category": "kompjuteri-i-oprema",
+      "group": "citaci-kartica",
+      "brand": "Ugreen",
+      "sku": "CR127",
+      "price_rsd": 1099,
+      "img_thumb": "/images/products/ugreen-cr127-usb-3-0-citac-memorijskih-kartica-01-thumb.webp",
+      "q_ascii": "usb 3.0 citac memorijskih kartica sd / micro sd – ugreen cr127 ugreen cr127 kompjuteri-i-oprema citaci-kartica ugreen-cr127-usb-3-0-citac-memorijskih-kartica 6957303822508"
     }
   ]
 }

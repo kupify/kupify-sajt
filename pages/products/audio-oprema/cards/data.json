@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 32,
+  "total_products": 33,
   "page_size": 18,
   "products": [
     {
@@ -53,6 +53,19 @@
       "brand": "Gembird",
       "sku": "A-63M35F-0.2M",
       "gtin13": "8716309105842"
+    },
+    {
+      "listing_id": "KPF-000461",
+      "name": "Audio kabl 3.5mm muško - muški, 1m – Kettz AUX-69",
+      "price_rsd": 119,
+      "slug": "kettz-aux-69-audio-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-20",
+      "img_thumb": "/images/products/kettz-aux-69-audio-kabl-3-5mm-muski-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "AUX-69",
+      "gtin13": "8606018831753"
     },
     {
       "listing_id": "KPF-000453",
