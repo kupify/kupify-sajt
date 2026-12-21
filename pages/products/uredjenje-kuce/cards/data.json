@@ -1,6 +1,6 @@
 {
   "category": "uredjenje-kuce",
-  "total_products": 2,
+  "total_products": 3,
   "page_size": 18,
   "products": [
     {
@@ -27,6 +27,19 @@
       "img_thumb": "/images/products/kupify-sbp-klj-01-sigurnosna-bravica-za-prozor-01-thumb.webp",
       "brand": "Kupify",
       "sku": "SBP-KLJ-01"
+    },
+    {
+      "listing_id": "KPF-000464",
+      "name": "Sušilica za veš sa žicom za sušenje 18m – Zilan ZLN7764",
+      "price_rsd": 1899,
+      "slug": "zilan-zln7764-susilica-za-ves-18m",
+      "category": "uredjenje-kuce",
+      "group": "susilice-za-ves",
+      "date_added_sort": "2026-12-21",
+      "img_thumb": "/images/products/zilan-zln7764-susilica-za-ves-18m-01-thumb.webp",
+      "brand": "Zilan",
+      "sku": "ZLN7764",
+      "gtin13": "6423154017764"
     }
   ]
 }
