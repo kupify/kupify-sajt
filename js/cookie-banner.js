@@ -10,6 +10,14 @@ function initAnalyticsEvents() {
 
 // 1) GA loader – zove se samo POSLE pristanka
 function loadGA() {
+  // Preskoči analitiku za interni saobraćaj.
+  const isInternalVisitor = document.cookie.split(";")
+    .some(cookie => cookie.trim() === "kupify_internal=1");
+
+  if (isInternalVisitor) {
+    return;
+  }
+
   const isProductionDomain =
     location.hostname === "kupify.rs" ||
     location.hostname === "www.kupify.rs";
