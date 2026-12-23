@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 34,
+  "total_products": 37,
   "page_size": 18,
   "products": [
     {
@@ -326,6 +326,45 @@
       "brand": "Gembird",
       "sku": "CCA-404",
       "gtin13": "8716309024570"
+    },
+    {
+      "listing_id": "KPF-000468",
+      "name": "Stereo kabl 3.5mm muško - muški, 10m – Gembird CCA-404-10M",
+      "price_rsd": 259,
+      "slug": "gembird-cca-404-10m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-23",
+      "img_thumb": "/images/products/gembird-cca-404-10m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-404-10M",
+      "gtin13": "8716309024587"
+    },
+    {
+      "listing_id": "KPF-000467",
+      "name": "Stereo kabl 3.5mm muško - muški, 2m – Gembird CCA-404-2M",
+      "price_rsd": 129,
+      "slug": "gembird-cca-404-2m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-23",
+      "img_thumb": "/images/products/gembird-cca-404-2m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-404-2M",
+      "gtin13": "8716309092036"
+    },
+    {
+      "listing_id": "KPF-000466",
+      "name": "Stereo kabl 3.5mm muško - muški, 5m – Gembird CCA-404-5M",
+      "price_rsd": 199,
+      "slug": "gembird-cca-404-5m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-23",
+      "img_thumb": "/images/products/gembird-cca-404-5m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "CCA-404-5M",
+      "gtin13": "8716309026765"
     },
     {
       "listing_id": "KPF-000409",

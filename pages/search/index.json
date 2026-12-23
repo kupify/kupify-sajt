@@ -3152,7 +3152,7 @@
       "group": "kablovi-i-adapteri",
       "brand": "Ugreen",
       "sku": "AV161",
-      "price_rsd": 1399,
+      "price_rsd": 1199,
       "img_thumb": "/images/products/ugreen-av161-usb-c-na-3-5mm-audio-adapter-dac-01-thumb.webp",
       "q_ascii": "usb-c na 3.5mm audio adapter sa dac cipom – ugreen av161 ugreen av161 mobilni-telefoni-i-oprema kablovi-i-adapteri ugreen-av161-usb-c-na-3-5mm-audio-adapter-dac 6957303881543"
     },
@@ -5579,6 +5579,42 @@
       "price_rsd": 699,
       "img_thumb": "/images/products/gembird-ta-uc-ac2pdqc38-car-01-usb-auto-punjac-qc3-0-pd-01-thumb.webp",
       "q_ascii": "brzi auto punjac, 2 usb porta qc3.0 i pd, 38w – gembird ta-uc-ac2pdqc38-car-01 gembird ta-uc-ac2pdqc38-car-01 auto-oprema usb-punjaci gembird-ta-uc-ac2pdqc38-car-01-usb-auto-punjac-qc3-0-pd 8716309129671"
+    },
+    {
+      "listing_id": "KPF-000466",
+      "name": "Stereo kabl 3.5mm muško - muški, 5m – Gembird CCA-404-5M",
+      "slug": "gembird-cca-404-5m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-404-5M",
+      "price_rsd": 199,
+      "img_thumb": "/images/products/gembird-cca-404-5m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "q_ascii": "stereo kabl 3.5mm musko - muski, 5m – gembird cca-404-5m gembird cca-404-5m audio-oprema kablovi-i-adapteri gembird-cca-404-5m-stereo-kabl-3-5mm-muski 8716309026765"
+    },
+    {
+      "listing_id": "KPF-000467",
+      "name": "Stereo kabl 3.5mm muško - muški, 2m – Gembird CCA-404-2M",
+      "slug": "gembird-cca-404-2m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-404-2M",
+      "price_rsd": 129,
+      "img_thumb": "/images/products/gembird-cca-404-2m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "q_ascii": "stereo kabl 3.5mm musko - muski, 2m – gembird cca-404-2m gembird cca-404-2m audio-oprema kablovi-i-adapteri gembird-cca-404-2m-stereo-kabl-3-5mm-muski 8716309092036"
+    },
+    {
+      "listing_id": "KPF-000468",
+      "name": "Stereo kabl 3.5mm muško - muški, 10m – Gembird CCA-404-10M",
+      "slug": "gembird-cca-404-10m-stereo-kabl-3-5mm-muski",
+      "category": "audio-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Gembird",
+      "sku": "CCA-404-10M",
+      "price_rsd": 259,
+      "img_thumb": "/images/products/gembird-cca-404-10m-stereo-kabl-3-5mm-muski-01-thumb.webp",
+      "q_ascii": "stereo kabl 3.5mm musko - muski, 10m – gembird cca-404-10m gembird cca-404-10m audio-oprema kablovi-i-adapteri gembird-cca-404-10m-stereo-kabl-3-5mm-muski 8716309024587"
     }
   ]
 }
