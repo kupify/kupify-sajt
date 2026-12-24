@@ -1,6 +1,6 @@
 {
   "category": "auto-oprema",
-  "total_products": 32,
+  "total_products": 33,
   "page_size": 18,
   "products": [
     {
@@ -249,6 +249,19 @@
       "brand": "Gembird",
       "sku": "TA-CHWAV-01",
       "gtin13": "8716309125550"
+    },
+    {
+      "listing_id": "KPF-000469",
+      "name": "Kabl za video signal i napajanje rikverc kamere, 6m – Kettz RK-KT6M",
+      "price_rsd": 299,
+      "slug": "kettz-rk-kt6m-av-kabl-rikverc-kamere",
+      "category": "auto-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-24",
+      "img_thumb": "/images/products/kettz-rk-kt6m-av-kabl-rikverc-kamere-01-thumb.webp",
+      "brand": "Kettz",
+      "sku": "RK-KT6M",
+      "gtin13": "8605054711098"
     },
     {
       "listing_id": "KPF-000396",

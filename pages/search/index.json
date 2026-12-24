@@ -98,7 +98,7 @@
     },
     {
       "listing_id": "KPF-000009",
-      "name": "Spoljna mrežasta TV antena sa pojačivačem 38 dB – Falcom ANT-408AL",
+      "name": "Spoljna mrežasta TV antena sa pojačivačem 35dB – Falcom ANT-408AL",
       "slug": "spoljna-mrezasta-tv-antena-sa-pojacivacem-ant-408al",
       "category": "tv-i-video",
       "group": "antene",
@@ -106,7 +106,7 @@
       "sku": "ANT-408AL",
       "price_rsd": 2299,
       "img_thumb": "/images/products/spoljna-mrezasta-tv-antena-sa-pojacivacem-ant-408al-01-thumb.webp",
-      "q_ascii": "spoljna mrezasta tv antena sa pojacivacem 38 db – falcom ant-408al falcom ant-408al tv-i-video antene spoljna-mrezasta-tv-antena-sa-pojacivacem-ant-408al 3856001016260"
+      "q_ascii": "spoljna mrezasta tv antena sa pojacivacem 35db – falcom ant-408al falcom ant-408al tv-i-video antene spoljna-mrezasta-tv-antena-sa-pojacivacem-ant-408al 3856001016260"
     },
     {
       "listing_id": "KPF-000010",
@@ -5615,6 +5615,18 @@
       "price_rsd": 259,
       "img_thumb": "/images/products/gembird-cca-404-10m-stereo-kabl-3-5mm-muski-01-thumb.webp",
       "q_ascii": "stereo kabl 3.5mm musko - muski, 10m – gembird cca-404-10m gembird cca-404-10m audio-oprema kablovi-i-adapteri gembird-cca-404-10m-stereo-kabl-3-5mm-muski 8716309024587"
+    },
+    {
+      "listing_id": "KPF-000469",
+      "name": "Kabl za video signal i napajanje rikverc kamere, 6m – Kettz RK-KT6M",
+      "slug": "kettz-rk-kt6m-av-kabl-rikverc-kamere",
+      "category": "auto-oprema",
+      "group": "kablovi-i-adapteri",
+      "brand": "Kettz",
+      "sku": "RK-KT6M",
+      "price_rsd": 299,
+      "img_thumb": "/images/products/kettz-rk-kt6m-av-kabl-rikverc-kamere-01-thumb.webp",
+      "q_ascii": "kabl za video signal i napajanje rikverc kamere, 6m – kettz rk-kt6m kettz rk-kt6m auto-oprema kablovi-i-adapteri kettz-rk-kt6m-av-kabl-rikverc-kamere 8605054711098"
     }
   ]
 }
