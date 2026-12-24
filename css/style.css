@@ -533,13 +533,14 @@ header.has-sticky-search {
 
 .home-h1 {
 
-    margin: 0 auto;
+    margin: 0 auto 1.5rem;
     padding: 0.6rem 1.5rem;
-    font-size: 1.3rem;
+    font-size: 1.4rem;
     line-height: 1.5;
     font-weight: 600;
+    letter-spacing: 0.02em;
     color: rgb(var(--text-dark), 0.9);
-    background: rgb(var(--brand-teal), 0.06);
+    background: rgb(var(--brand-teal), 0.04);
     border-radius: 8px;
     border: 0.5px dotted;
     border-color: rgb(var(--text-dark), 0.1);
@@ -557,6 +558,71 @@ header.has-sticky-search {
         padding: 0.6rem;
         font-size: 1rem;
         border-radius: 4px;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.home-trust {
+    --home-trust-border: rgba(var(--text-dark), 0.12);
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background:rgb(var(--brand-teal), 0.04);
+    border: 0.5px dotted var(--home-trust-border);
+    border-radius: 0.6rem;
+    color: rgb(var(--text-mid));
+    font-size: 0.8rem;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.home-trust > li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0.4rem;
+}
+
+.home-trust > li + li {
+    border-inline-start: 0.5px dotted var(--home-trust-border);
+}
+
+.home-trust-icon {
+    display: block;
+    flex: 0 0 auto;
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.home-trust span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .home-trust {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        font-size: 0.72rem;
+    }
+
+    .home-trust > li {
+        justify-content: flex-start;
+        padding: 0.6rem 0.55rem;
+    }
+
+    .home-trust > li:nth-child(3) {
+        border-inline-start: 0;
+    }
+
+    .home-trust > li:nth-child(n + 3) {
+        border-block-start: 1px solid var(--home-trust-border);
     }
 }
 
@@ -2773,7 +2839,7 @@ footer {
     margin: 2rem auto;
     padding: 0 1.25rem;
     color: rgb(var(--text-dark), 0.9);
-    background: rgb(var(--brand-teal), 0.06);
+    background: rgb(var(--brand-teal), 0.04);
     border-radius: 8px;
     border: 0.5px dotted;
     border-color: rgb(var(--text-dark), 0.1);
