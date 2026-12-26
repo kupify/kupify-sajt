@@ -1,6 +1,6 @@
 {
   "category": "kompjuteri-i-oprema",
-  "total_products": 171,
+  "total_products": 166,
   "page_size": 18,
   "products": [
     {
@@ -126,7 +126,7 @@
       "price_rsd": 499,
       "slug": "ugreen-us276-adapter-usb-a-muski-na-usb-c-zenski",
       "category": "kompjuteri-i-oprema",
-      "group": "usb-adapteri",
+      "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-09-06",
       "img_thumb": "/images/products/ugreen-us276-adapter-usb-a-muski-na-usb-c-zenski-01-thumb.webp",
       "brand": "UGREEN",
@@ -381,19 +381,6 @@
       "gtin13": "6971690793913"
     },
     {
-      "listing_id": "KPF-000427",
-      "name": "Drveni stereo zvučnici za PC, 3.5mm, USB – Microlab B56",
-      "price_rsd": 1799,
-      "slug": "microlab-b56-drveni-pc-zvucnici",
-      "category": "kompjuteri-i-oprema",
-      "group": "zvucnici",
-      "date_added_sort": "2026-11-28",
-      "img_thumb": "/images/products/microlab-b56-drveni-pc-zvucnici-01-thumb.webp",
-      "brand": "Microlab",
-      "sku": "B56",
-      "gtin13": "6945198852083"
-    },
-    {
       "listing_id": "KPF-000089",
       "name": "Dual-Bay SATA Docking stanica USB 3.0 za 2.5\" i 3.5\" HDD i SSD – Ugreen CM198",
       "price_rsd": 4399,
@@ -535,32 +522,6 @@
       "brand": "UGREEN",
       "sku": "CM678",
       "gtin13": "6941876217281"
-    },
-    {
-      "listing_id": "KPF-000369",
-      "name": "Gejmerske bluetooth slušalice sa mikrofonom – A4Tech Bloody A4-GR370",
-      "price_rsd": 4299,
-      "slug": "a4tech-bloody-a4-gr370-gejmerske-bluetooth-slusalice-sa-mikrofonom",
-      "category": "kompjuteri-i-oprema",
-      "group": "slusalice",
-      "date_added_sort": "2026-10-08",
-      "img_thumb": "/images/products/a4tech-bloody-a4-gr370-gejmerske-bluetooth-slusalice-sa-mikrofonom-01-thumb.webp",
-      "brand": "A4Tech",
-      "sku": "Bloody A4-GR370",
-      "gtin13": "4711422002317"
-    },
-    {
-      "listing_id": "KPF-000177",
-      "name": "Gejmerske USB slušalice sa mikrofonom – A4Tech Fstyler FH300U",
-      "price_rsd": 1999,
-      "slug": "a4tech-fstyler-fh300u-slusalice",
-      "category": "kompjuteri-i-oprema",
-      "group": "slusalice",
-      "date_added_sort": "2026-03-18",
-      "img_thumb": "/images/products/a4tech-fstyler-fh300u-slusalice-01-thumb.webp",
-      "brand": "A4Tech",
-      "sku": "Fstyler A4-FH300U",
-      "gtin13": "4711421981101"
     },
     {
       "listing_id": "KPF-000278",
@@ -849,19 +810,6 @@
       "gtin13": "8716309104265"
     },
     {
-      "listing_id": "KPF-000179",
-      "name": "PC slušalice sa mikrofonom – Gembird MHS-002",
-      "price_rsd": 999,
-      "slug": "gembird-mhs-002-slusalice",
-      "category": "kompjuteri-i-oprema",
-      "group": "slusalice",
-      "date_added_sort": "2026-03-18",
-      "img_thumb": "/images/products/gembird-mhs-002-slusalice-01-thumb.webp",
-      "brand": "Gembird",
-      "sku": "MHS-002",
-      "gtin13": "8716309079884"
-    },
-    {
       "listing_id": "KPF-000041",
       "name": "Podesivi dupli stoni nosač za dva monitora 17-32“ Gembird MA-D2-011",
       "price_rsd": 2799,
@@ -958,7 +906,7 @@
       "price_rsd": 3199,
       "slug": "podesivo-stono-postolje-monitor-gembird-ms-d1st-02",
       "category": "kompjuteri-i-oprema",
-      "group": "tv-nosaci",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-21",
       "img_thumb": "/images/products/podesivo-stono-postolje-monitor-gembird-ms-d1st-02-01-thumb.webp",
       "brand": "Gembird",
@@ -1223,19 +1171,6 @@
       "brand": "Gembird",
       "sku": "NBS-D1-04",
       "gtin13": "8716309132329"
-    },
-    {
-      "listing_id": "KPF-000184",
-      "name": "Slušalice sa mikrofonom za laptop ili telefon – Gembird MHS-03-WTRD",
-      "price_rsd": 899,
-      "slug": "gembird-mhs-03-wtrd-slusalice-sa-mikrofonom",
-      "category": "kompjuteri-i-oprema",
-      "group": "slusalice",
-      "date_added_sort": "2026-03-22",
-      "img_thumb": "/images/products/gembird-mhs-03-wtrd-slusalice-sa-mikrofonom-01-thumb.webp",
-      "brand": "Gembird",
-      "sku": "MHS-03-WTRD",
-      "gtin13": "8716309113670"
     },
     {
       "listing_id": "KPF-000347",
@@ -1620,7 +1555,7 @@
       "price_rsd": 2699,
       "slug": "univerzalno-stono-postolje-za-monitor-13-32-inca-gembird-ms-d1st-04",
       "category": "kompjuteri-i-oprema",
-      "group": "tv-nosaci",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-22",
       "img_thumb": "/images/products/univerzalno-stono-postolje-za-monitor-13-32-inca-gembird-ms-d1st-04-01-thumb.webp",
       "brand": "Gembird",
@@ -1867,7 +1802,7 @@
       "price_rsd": 2599,
       "slug": "mediarange-mr1902-usb-fles-memorija-128gb",
       "category": "kompjuteri-i-oprema",
-      "group": "usb-flash",
+      "group": "usb-fles-memorije",
       "date_added_sort": "2026-11-05",
       "img_thumb": "/images/products/mediarange-mr1902-usb-fles-memorija-128gb-01-thumb.webp",
       "brand": "MediaRange",

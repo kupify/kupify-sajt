@@ -1,6 +1,6 @@
 {
   "category": "audio-oprema",
-  "total_products": 37,
+  "total_products": 42,
   "page_size": 18,
   "products": [
     {
@@ -185,6 +185,32 @@
       "gtin13": "8716309131988"
     },
     {
+      "listing_id": "KPF-000427",
+      "name": "Drveni stereo zvučnici za PC, 3.5mm, USB – Microlab B56",
+      "price_rsd": 1799,
+      "slug": "microlab-b56-drveni-pc-zvucnici",
+      "category": "audio-oprema",
+      "group": "zvucnici",
+      "date_added_sort": "2026-11-28",
+      "img_thumb": "/images/products/microlab-b56-drveni-pc-zvucnici-01-thumb.webp",
+      "brand": "Microlab",
+      "sku": "B56",
+      "gtin13": "6945198852083"
+    },
+    {
+      "listing_id": "KPF-000369",
+      "name": "Gejmerske bluetooth slušalice sa mikrofonom – A4Tech Bloody A4-GR370",
+      "price_rsd": 4299,
+      "slug": "a4tech-bloody-a4-gr370-gejmerske-bluetooth-slusalice-sa-mikrofonom",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-10-08",
+      "img_thumb": "/images/products/a4tech-bloody-a4-gr370-gejmerske-bluetooth-slusalice-sa-mikrofonom-01-thumb.webp",
+      "brand": "A4Tech",
+      "sku": "Bloody A4-GR370",
+      "gtin13": "4711422002317"
+    },
+    {
       "listing_id": "KPF-000451",
       "name": "Gejmerske slušalice sa mikrofonom – A4Tech Fstyler FH200i",
       "price_rsd": 1699,
@@ -196,6 +222,19 @@
       "brand": "A4Tech",
       "sku": "FH200i",
       "gtin13": "4711421956956"
+    },
+    {
+      "listing_id": "KPF-000177",
+      "name": "Gejmerske USB slušalice sa mikrofonom – A4Tech Fstyler FH300U",
+      "price_rsd": 1999,
+      "slug": "a4tech-fstyler-fh300u-slusalice",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-03-18",
+      "img_thumb": "/images/products/a4tech-fstyler-fh300u-slusalice-01-thumb.webp",
+      "brand": "A4Tech",
+      "sku": "Fstyler A4-FH300U",
+      "gtin13": "4711421981101"
     },
     {
       "listing_id": "KPF-000459",
@@ -250,6 +289,19 @@
       "gtin13": "8716309079891"
     },
     {
+      "listing_id": "KPF-000179",
+      "name": "PC slušalice sa mikrofonom – Gembird MHS-002",
+      "price_rsd": 999,
+      "slug": "gembird-mhs-002-slusalice",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-03-18",
+      "img_thumb": "/images/products/gembird-mhs-002-slusalice-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MHS-002",
+      "gtin13": "8716309079884"
+    },
+    {
       "listing_id": "KPF-000360",
       "name": "Produžni audio kabl - 3.5 mm muški na ženski, 5 m – Gembird CCA-421S-5M",
       "price_rsd": 199,
@@ -300,6 +352,19 @@
       "brand": "Gembird",
       "sku": "CCA-423-3M",
       "gtin13": "8716309073257"
+    },
+    {
+      "listing_id": "KPF-000184",
+      "name": "Slušalice sa mikrofonom za laptop ili telefon – Gembird MHS-03-WTRD",
+      "price_rsd": 899,
+      "slug": "gembird-mhs-03-wtrd-slusalice-sa-mikrofonom",
+      "category": "audio-oprema",
+      "group": "slusalice",
+      "date_added_sort": "2026-03-22",
+      "img_thumb": "/images/products/gembird-mhs-03-wtrd-slusalice-sa-mikrofonom-01-thumb.webp",
+      "brand": "Gembird",
+      "sku": "MHS-03-WTRD",
+      "gtin13": "8716309113670"
     },
     {
       "listing_id": "KPF-000276",
