@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 123,
+  "total_products": 124,
   "page_size": 18,
   "products": [
     {
@@ -884,6 +884,20 @@
       "brand": "Kettz",
       "sku": "AS-K020",
       "gtin13": "8605054708265"
+    },
+    {
+      "listing_id": "KPF-000471",
+      "name": "Stalak - postolje za TV 32-55\" sa točkićima i policom – Gembird TVS-55T-01",
+      "price_rsd": 9999,
+      "slug": "gembird-tvs-55t-01-podni-stalak-za-tv-sa-tockicima",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "date_added_sort": "2026-12-27",
+      "img_thumb": "/images/products/gembird-tvs-55t-01-podni-stalak-za-tv-sa-tockicima-01-thumb.webp",
+      "url": "/proizvod/gembird-tvs-55t-01-podni-stalak-za-tv-sa-tockicima/",
+      "brand": "Gembird",
+      "sku": "TVS-55T-01",
+      "gtin13": "8716309135030"
     },
     {
       "listing_id": "KPF-000262",
