@@ -12,6 +12,7 @@
       "group": "misevi",
       "date_added_sort": "2026-04-27",
       "img_thumb": "/images/products/cudy-ms9945-2-u-1-bezicni-mis-bluetooth-2-4-ghz-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/cudy-ms9945-2-u-1-bezicni-mis-bluetooth-2-4-ghz/",
       "brand": "Cudy",
       "sku": "MS9945",
       "gtin13": "6978327850025"
@@ -25,6 +26,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-07",
       "img_thumb": "/images/products/usb-a-usb-c-fles-memorija-128gb-mediarange-mr938-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-a-usb-c-fles-memorija-128gb-mediarange-mr938/",
       "brand": "MediaRange",
       "sku": "MR938",
       "gtin13": "4260664870791"
@@ -38,6 +40,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-27",
       "img_thumb": "/images/products/cudy-uh200-usb-3-0-type-c-citac-kartica-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/cudy-uh200-usb-3-0-type-c-citac-kartica/",
       "brand": "Cudy",
       "sku": "UH200",
       "gtin13": "6971690794873"
@@ -51,6 +54,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-01-19",
       "img_thumb": "/images/products/citac-memorijskih-kartica-sd-micro-sd-ugreen-cm185-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/citac-memorijskih-kartica-sd-micro-sd-ugreen-cm185/",
       "brand": "Ugreen",
       "sku": "CM185 50706",
       "gtin13": "6957303857067"
@@ -61,9 +65,10 @@
       "price_rsd": 3799,
       "slug": "gembird-ggs-umgl4-02-4-u-1-gejmerski-set-ghost",
       "category": "kompjuteri-i-oprema",
-      "group": "gejmerski-kompleti",
+      "group": "tastature",
       "date_added_sort": "2026-06-23",
       "img_thumb": "/images/products/gembird-ggs-umgl4-02-4-u-1-gejmerski-set-ghost-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ggs-umgl4-02-4-u-1-gejmerski-set-ghost/",
       "brand": "Gembird",
       "sku": "GGS-UMGL4-02",
       "gtin13": "8716309118101"
@@ -77,6 +82,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-13",
       "img_thumb": "/images/products/usb-3-0-usb-c-citac-memorijskih-kartica-sd-microsd-kettz-kt-cr61-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-3-0-usb-c-citac-memorijskih-kartica-sd-microsd-kettz-kt-cr61/",
       "brand": "Kettz",
       "sku": "KT-CR61",
       "gtin13": "8605054711944"
@@ -90,6 +96,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-09-27",
       "img_thumb": "/images/products/gembird-a-cm-combo9-03-usb-c-hub-9-portova-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-a-cm-combo9-03-usb-c-hub-9-portova/",
       "brand": "Gembird",
       "sku": "A-CM-COMBO9-03",
       "gtin13": "8602231782346"
@@ -103,6 +110,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-01-19",
       "img_thumb": "/images/products/a-rgb-ventilator-kuler-za-pc-kuciste-deepcool-fc120-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/a-rgb-ventilator-kuler-za-pc-kuciste-deepcool-fc120/",
       "brand": "DeepCool",
       "sku": "FC120",
       "gtin13": "6933412710554"
@@ -116,6 +124,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-01-19",
       "img_thumb": "/images/products/a-rgb-ventilator-kuler-za-pc-kuciste-deepcool-fl12-se-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/a-rgb-ventilator-kuler-za-pc-kuciste-deepcool-fl12-se/",
       "brand": "DeepCool",
       "sku": "FL12 SE",
       "gtin13": "6933412785309"
@@ -129,6 +138,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-09-06",
       "img_thumb": "/images/products/ugreen-us276-adapter-usb-a-muski-na-usb-c-zenski-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-us276-adapter-usb-a-muski-na-usb-c-zenski/",
       "brand": "UGREEN",
       "sku": "US276",
       "gtin13": "6957303855339"
@@ -142,6 +152,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-05-09",
       "img_thumb": "/images/products/deepcool-pf500x-atx-pc-napajanje-500w-80-plus-bronze-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-pf500x-atx-pc-napajanje-500w-80-plus-bronze/",
       "brand": "DeepCool",
       "sku": "PF500X",
       "gtin13": "6933412743804"
@@ -155,6 +166,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-01-09",
       "img_thumb": "/images/products/atx-pc-napajanje-500w-gembird-gmb-500-12-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/atx-pc-napajanje-500w-gembird-gmb-500-12/",
       "brand": "Gembird",
       "sku": "GMB-500-12",
       "gtin13": "6945398958468"
@@ -168,6 +180,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-08-25",
       "img_thumb": "/images/products/gembird-gmb-560-12-atx-pc-napajanje-560w-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-gmb-560-12-atx-pc-napajanje-560w/",
       "brand": "Gembird",
       "sku": "GMB-560-12",
       "gtin13": "6945398958470"
@@ -181,6 +194,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-05-08",
       "img_thumb": "/images/products/deepcool-pf600x-napajanje-za-pc-600w-80-plus-bronze-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-pf600x-napajanje-za-pc-600w-80-plus-bronze/",
       "brand": "DeepCool",
       "sku": "PF600X",
       "gtin13": "6933412743941"
@@ -194,6 +208,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-01-09",
       "img_thumb": "/images/products/atx-pc-napajanje-600w-gembird-gmb-600-pro-80-plus-bronze-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/atx-pc-napajanje-600w-gembird-gmb-600-pro-80-plus-bronze/",
       "brand": "Gembird",
       "sku": "GMB-600-PRO",
       "gtin13": "9780300520200"
@@ -207,6 +222,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-01-17",
       "img_thumb": "/images/products/atx-pc-napajanje-ugd-power-d600-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/atx-pc-napajanje-ugd-power-d600/",
       "brand": "UGD Power",
       "sku": "D600",
       "gtin13": "8606112328128"
@@ -220,6 +236,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-01-14",
       "img_thumb": "/images/products/atx-pc-napajanje-ugd-power-g650-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/atx-pc-napajanje-ugd-power-g650/",
       "brand": "UGD Power",
       "sku": "G650",
       "gtin13": "8606112328135"
@@ -233,6 +250,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2025-12-20",
       "img_thumb": "/images/products/atx-pc-napajanje-650w-gembird-gmb-650-12-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/atx-pc-napajanje-650w-gembird-gmb-650-12/",
       "brand": "Gembird",
       "sku": "GMB-650-12",
       "gtin13": "6945398958472"
@@ -246,6 +264,7 @@
       "group": "pc-napajanja",
       "date_added_sort": "2026-09-09",
       "img_thumb": "/images/products/deepcool-pf750x-atx-pc-napajanje-750w-80-plus-bronze-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-pf750x-atx-pc-napajanje-750w-80-plus-bronze/",
       "brand": "DeepCool",
       "sku": "PF750X",
       "gtin13": "6933412756415"
@@ -256,9 +275,10 @@
       "price_rsd": 7799,
       "slug": "ugd-power-u750-atx-pc-napajanje-750w",
       "category": "kompjuteri-i-oprema",
-      "group": "napajanja",
+      "group": "pc-napajanja",
       "date_added_sort": "2026-11-15",
       "img_thumb": "/images/products/ugd-power-u750-atx-pc-napajanje-750w-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugd-power-u750-atx-pc-napajanje-750w/",
       "brand": "UGD Power",
       "sku": "U750",
       "gtin13": "8606035700018"
@@ -272,6 +292,7 @@
       "group": "tastature",
       "date_added_sort": "2026-10-12",
       "img_thumb": "/images/products/gembird-kpd-w-02-bezicna-numericka-tastatura-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-kpd-w-02-bezicna-numericka-tastatura/",
       "brand": "Gembird",
       "sku": "KPD-W-02",
       "gtin13": "8716309124935"
@@ -285,6 +306,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-13",
       "img_thumb": "/images/products/gembird-muswb-6b-01-bezicni-bluetooth-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-muswb-6b-01-bezicni-bluetooth-mis/",
       "brand": "Gembird",
       "sku": "MUSWB-6B-01",
       "gtin13": "8716309103916"
@@ -298,6 +320,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-20",
       "img_thumb": "/images/products/gembird-musw-ergo-01-bezicni-ergonomski-vertikalni-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musw-ergo-01-bezicni-ergonomski-vertikalni-mis/",
       "brand": "Gembird",
       "sku": "MUSW-ERGO-01",
       "gtin13": "8716309104876"
@@ -311,6 +334,7 @@
       "group": "misevi",
       "date_added_sort": "2025-12-01",
       "img_thumb": "/images/products/bezicni-opticki-mis-gembird-musw-4b-01-w-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/bezicni-opticki-mis-gembird-musw-4b-01-w/",
       "brand": "Gembird",
       "sku": "MUSW-4B-01-W",
       "gtin13": "8716309104159"
@@ -324,6 +348,7 @@
       "group": "misevi",
       "date_added_sort": "2026-05-30",
       "img_thumb": "/images/products/gembird-musw-6b-02-bezicni-opticki-mis-6-tastera-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musw-6b-02-bezicni-opticki-mis-6-tastera/",
       "brand": "Gembird",
       "sku": "MUSW-6B-02",
       "gtin13": "8716309121811"
@@ -337,6 +362,7 @@
       "group": "misevi",
       "date_added_sort": "2026-05-30",
       "img_thumb": "/images/products/gembird-musw-6b-02-bg-bezicni-opticki-mis-6-tastera-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musw-6b-02-bg-bezicni-opticki-mis-6-tastera/",
       "brand": "Gembird",
       "sku": "MUSW-6B-02-BG",
       "gtin13": "8716309121897"
@@ -350,6 +376,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-07",
       "img_thumb": "/images/products/gembird-musw-6b-01-bezicni-opticki-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musw-6b-01-bezicni-opticki-mis/",
       "brand": "Gembird",
       "sku": "MUSW-6B-01",
       "gtin13": "8716309103947"
@@ -363,6 +390,7 @@
       "group": "bluetooth-adapteri",
       "date_added_sort": "2026-02-03",
       "img_thumb": "/images/products/bluetooth-5-0-usb-adapter-gembird-btd-mini8-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/bluetooth-5-0-usb-adapter-gembird-btd-mini8/",
       "brand": "Gembird",
       "sku": "BTD-MINI8",
       "gtin13": "8601872452342"
@@ -376,6 +404,7 @@
       "group": "bluetooth-adapteri",
       "date_added_sort": "2026-01-26",
       "img_thumb": "/images/products/bluetooth-nano-usb-adapter-cudy-bu530-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/bluetooth-nano-usb-adapter-cudy-bu530/",
       "brand": "Cudy",
       "sku": "BU530",
       "gtin13": "6971690793913"
@@ -389,6 +418,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-01-19",
       "img_thumb": "/images/products/dual-bay-usb-docking-stanica-za-sata-hdd-ssd-ugreen-cm198-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/dual-bay-usb-docking-stanica-za-sata-hdd-ssd-ugreen-cm198/",
       "brand": "Ugreen",
       "sku": "CM198 50857",
       "gtin13": "6957303858576"
@@ -402,6 +432,7 @@
       "group": "zvucne-kartice",
       "date_added_sort": "2026-03-16",
       "img_thumb": "/images/products/eksterna-usb-zvucna-kartica-ugreen-us205-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/eksterna-usb-zvucna-kartica-ugreen-us205/",
       "brand": "UGREEN",
       "sku": "US205",
       "gtin13": "6957303837243"
@@ -415,6 +446,7 @@
       "group": "zvucne-kartice",
       "date_added_sort": "2026-02-03",
       "img_thumb": "/images/products/eksterna-usb-zvucna-kartica-gembird-virtus-plus-sc-usb2-0-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/eksterna-usb-zvucna-kartica-gembird-virtus-plus-sc-usb2-0-01/",
       "brand": "Gembird",
       "sku": "Virtus Plus SC-USB2.0-01",
       "gtin13": "8716309100441"
@@ -428,6 +460,7 @@
       "group": "hdd-ssd",
       "date_added_sort": "2026-03-28",
       "img_thumb": "/images/products/silicon-power-armor-a60-1tb-eksterni-hard-disk-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/silicon-power-armor-a60-1tb-eksterni-hard-disk/",
       "brand": "Silicon Power",
       "sku": "SP010TBPHDA60S3K",
       "gtin13": "4713436131694"
@@ -441,6 +474,7 @@
       "group": "hdd-ssd",
       "date_added_sort": "2026-03-28",
       "img_thumb": "/images/products/silicon-power-armor-a60-2tb-eksterni-hard-disk-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/silicon-power-armor-a60-2tb-eksterni-hard-disk/",
       "brand": "Silicon Power",
       "sku": "SP020TBPHDA60S3K",
       "gtin13": "4712702636000"
@@ -454,6 +488,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-10-17",
       "img_thumb": "/images/products/ugreen-us221-eksterno-kuciste-za-sata-hdd-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-us221-eksterno-kuciste-za-sata-hdd/",
       "brand": "UGREEN",
       "sku": "US221",
       "gtin13": "6957303857432"
@@ -467,6 +502,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-11-29",
       "img_thumb": "/images/products/ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-us300-70498-eksterno-kuciste-za-hdd-ssd/",
       "brand": "UGREEN",
       "sku": "US300 (70498)",
       "gtin13": "6957303874989"
@@ -480,6 +516,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-09-06",
       "img_thumb": "/images/products/ugreen-us222-eksterno-kuciste-za-sata-hdd-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-us222-eksterno-kuciste-za-sata-hdd/",
       "brand": "Ugreen",
       "sku": "US222",
       "gtin13": "6957303854226"
@@ -493,6 +530,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-04-23",
       "img_thumb": "/images/products/gembird-ee3-u3s-3-eksterno-kuciste-za-3-5-inca-sata-hdd-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ee3-u3s-3-eksterno-kuciste-za-3-5-inca-sata-hdd/",
       "brand": "Gembird",
       "sku": "EE3-U3S-3",
       "gtin13": "8716309097604"
@@ -506,6 +544,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-10-12",
       "img_thumb": "/images/products/gembird-mf-95-02-fioka-za-hard-disk-12-7mm-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-mf-95-02-fioka-za-hard-disk-12-7mm/",
       "brand": "Gembird",
       "sku": "MF-95-02",
       "gtin13": "8716309086912"
@@ -519,6 +558,7 @@
       "group": "web-kamere",
       "date_added_sort": "2026-09-07",
       "img_thumb": "/images/products/ugreen-cm678-full-hd-1080p-web-kamera-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cm678-full-hd-1080p-web-kamera/",
       "brand": "UGREEN",
       "sku": "CM678",
       "gtin13": "6941876217281"
@@ -532,6 +572,7 @@
       "group": "misevi",
       "date_added_sort": "2026-05-31",
       "img_thumb": "/images/products/gembird-musg-rgb-01-led-gejmerski-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musg-rgb-01-led-gejmerski-mis/",
       "brand": "Gembird",
       "sku": "MUSG-RGB-01",
       "gtin13": "8716309121798"
@@ -545,6 +586,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-03-04",
       "img_thumb": "/images/products/gigabitni-lan-switch-cudy-gs1016-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabitni-lan-switch-cudy-gs1016/",
       "brand": "Cudy",
       "sku": "GS1016",
       "gtin13": "6971690791117"
@@ -558,6 +600,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-03-04",
       "img_thumb": "/images/products/gigabitni-lan-switch-dahua-pfs3005-5gt-l-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabitni-lan-switch-dahua-pfs3005-5gt-l/",
       "brand": "Dahua",
       "sku": "PFS3005-5GT-L",
       "gtin13": "6923172582010"
@@ -571,6 +614,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-03-01",
       "img_thumb": "/images/products/gigabitni-lan-switch-cudy-gs108d-v4-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabitni-lan-switch-cudy-gs108d-v4/",
       "brand": "Cudy",
       "sku": "GS108D 4.0",
       "gtin13": "6971690790103"
@@ -584,6 +628,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-03-01",
       "img_thumb": "/images/products/gigabit-lan-switch-metalni-cudy-gs105-v4-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabit-lan-switch-metalni-cudy-gs105-v4/",
       "brand": "Cudy",
       "sku": "GS105 4.0",
       "gtin13": "6971690790431"
@@ -597,6 +642,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-03-01",
       "img_thumb": "/images/products/gigabitni-lan-switch-metalni-cudy-gs108-v3-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabitni-lan-switch-metalni-cudy-gs108-v3/",
       "brand": "Cudy",
       "sku": "GS108 3.0",
       "gtin13": "6971690790554"
@@ -610,6 +656,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-02-27",
       "img_thumb": "/images/products/gigabit-lan-switch-sa-usb-c-napajanjem-cudy-gs105u-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gigabit-lan-switch-sa-usb-c-napajanjem-cudy-gs105u/",
       "brand": "Cudy",
       "sku": "GS105U",
       "gtin13": "6971690794262"
@@ -623,6 +670,7 @@
       "group": "web-kamere",
       "date_added_sort": "2026-01-11",
       "img_thumb": "/images/products/hd-web-kamera-sa-mikrofonom-gembird-cam83u-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/hd-web-kamera-sa-mikrofonom-gembird-cam83u/",
       "brand": "Gembird",
       "sku": "CAM83U",
       "gtin13": "4711421695152"
@@ -636,6 +684,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-11-22",
       "img_thumb": "/images/products/gembird-pc-189-vde-kabl-za-pc-napajanje-ups-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-pc-189-vde-kabl-za-pc-napajanje-ups/",
       "brand": "Gembird",
       "sku": "PC-189-VDE",
       "gtin13": "8716309023757"
@@ -649,6 +698,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-11-22",
       "img_thumb": "/images/products/gembird-pc-189-vde-kabl-za-pc-napajanje-ups-3m-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-pc-189-vde-kabl-za-pc-napajanje-ups-3m/",
       "brand": "Gembird",
       "sku": "PC-189-VDE-3M",
       "gtin13": "8716309037884"
@@ -662,6 +712,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-11-22",
       "img_thumb": "/images/products/gembird-pc-189-vde-kabl-za-pc-napajanje-ups-5m-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-pc-189-vde-kabl-za-pc-napajanje-ups-5m/",
       "brand": "Gembird",
       "sku": "PC-189-VDE-5M",
       "gtin13": "8716309037877"
@@ -675,6 +726,7 @@
       "group": "tastature",
       "date_added_sort": "2026-08-17",
       "img_thumb": "/images/products/gembird-kbs-um-04-set-tastatura-i-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-kbs-um-04-set-tastatura-i-mis/",
       "brand": "Gembird",
       "sku": "KBS-UM-04",
       "gtin13": "8716309118125"
@@ -688,6 +740,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-24",
       "img_thumb": "/images/products/deepcool-xfan-80-kuler-za-pc-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-xfan-80-kuler-za-pc/",
       "brand": "DeepCool",
       "sku": "XFAN 80",
       "gtin13": "6933412703242"
@@ -701,6 +754,7 @@
       "group": "mrezna-oprema",
       "date_added_sort": "2026-04-01",
       "img_thumb": "/images/products/cudy-fs108d-v4-lan-switch-8-portova-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/cudy-fs108d-v4-lan-switch-8-portova/",
       "brand": "Cudy",
       "sku": "FS108D V4.0",
       "gtin13": "6971690790042"
@@ -714,6 +768,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-13",
       "img_thumb": "/images/products/deepcool-rf120w-led-kuler-za-pc-beli-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-rf120w-led-kuler-za-pc-beli/",
       "brand": "DeepCool",
       "sku": "RF120W",
       "gtin13": "6933412710424"
@@ -727,6 +782,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-14",
       "img_thumb": "/images/products/deepcool-rf120r-led-kuler-za-pc-crveni-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-rf120r-led-kuler-za-pc-crveni/",
       "brand": "DeepCool",
       "sku": "RF120R",
       "gtin13": "6933412710400"
@@ -740,6 +796,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-12",
       "img_thumb": "/images/products/deepcool-rf120b-led-kuler-za-pc-plavi-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-rf120b-led-kuler-za-pc-plavi/",
       "brand": "DeepCool",
       "sku": "RF120B",
       "gtin13": "6933412710417"
@@ -753,6 +810,7 @@
       "group": "tastature",
       "date_added_sort": "2026-10-31",
       "img_thumb": "/images/products/a4tech-a4-s525n-mehanicka-gejmerska-tastatura-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/a4tech-a4-s525n-mehanicka-gejmerska-tastatura/",
       "brand": "A4Tech",
       "sku": "A4-S525N",
       "gtin13": "4711421002066"
@@ -766,6 +824,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-06-02",
       "img_thumb": "/images/products/gembird-nf-03-mini-usb-metalni-ventilator-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-nf-03-mini-usb-metalni-ventilator/",
       "brand": "Gembird",
       "sku": "NF-03",
       "gtin13": "8716309086639"
@@ -779,6 +838,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-10-12",
       "img_thumb": "/images/products/gembird-cc-sata-psy-adapter-kabl-molex-muski-na-2-sata-zenski-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-cc-sata-psy-adapter-kabl-molex-muski-na-2-sata-zenski/",
       "brand": "Gembird",
       "sku": "CC-SATA-PSY",
       "gtin13": "8716309039246"
@@ -792,6 +852,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-04-13",
       "img_thumb": "/images/products/gembird-ma-da2-03-nosac-za-2-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-da2-03-nosac-za-2-monitora/",
       "brand": "Gembird",
       "sku": "MA-DA2-03",
       "gtin13": "8716309127424"
@@ -805,6 +866,7 @@
       "group": "misevi",
       "date_added_sort": "2026-11-02",
       "img_thumb": "/images/products/gembird-mus-3b-02-usb-opticki-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-mus-3b-02-usb-opticki-mis/",
       "brand": "Gembird",
       "sku": "MUS-3B-02",
       "gtin13": "8716309104265"
@@ -818,6 +880,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-22",
       "img_thumb": "/images/products/podesivi-dupli-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-d2-011-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-dupli-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-d2-011/",
       "brand": "Gembird",
       "sku": "MA-D2-011",
       "gtin13": "6951939631213"
@@ -831,6 +894,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-04-13",
       "img_thumb": "/images/products/gembird-ma-da-04-nosac-za-monitor-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-da-04-nosac-za-monitor-laptop/",
       "brand": "Gembird",
       "sku": "MA-DA-04",
       "gtin13": "8716309127721"
@@ -844,6 +908,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-02",
       "img_thumb": "/images/products/podesivi-stoni-nosac-za-cetiri-monitora-13-32-inca-gembird-ma-d4-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-za-cetiri-monitora-13-32-inca-gembird-ma-d4-01/",
       "brand": "Gembird",
       "sku": "MA-D4-01",
       "gtin13": "8716309135399"
@@ -857,6 +922,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-11",
       "img_thumb": "/images/products/podesivi-nosac-ruka-za-monitor-gembird-ma-d1-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-nosac-ruka-za-monitor-gembird-ma-d1-02/",
       "brand": "Gembird",
       "sku": "MA-D1-02",
       "gtin13": "8716309127561"
@@ -867,9 +933,10 @@
       "price_rsd": 1399,
       "slug": "gembird-ms-table-01-podesivo-postolje-za-monitor-i-laptop",
       "category": "kompjuteri-i-oprema",
-      "group": "postolja-za-monitor",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2026-06-23",
       "img_thumb": "/images/products/gembird-ms-table-01-podesivo-postolje-za-monitor-i-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ms-table-01-podesivo-postolje-za-monitor-i-laptop/",
       "brand": "Gembird",
       "sku": "MS-TABLE-01",
       "gtin13": "8716309126205"
@@ -880,9 +947,10 @@
       "price_rsd": 1499,
       "slug": "gembird-ms-table-d-01-podesivo-postolje-monitora",
       "category": "kompjuteri-i-oprema",
-      "group": "postolja-za-monitor",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2026-03-29",
       "img_thumb": "/images/products/gembird-ms-table-d-01-podesivo-postolje-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ms-table-d-01-podesivo-postolje-monitora/",
       "brand": "Gembird",
       "sku": "MS-TABLE-D-01",
       "gtin13": "8716309135207"
@@ -896,6 +964,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-10-28",
       "img_thumb": "/images/products/gembird-ms-d1-01-nosac-postolje-za-monitor-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ms-d1-01-nosac-postolje-za-monitor/",
       "brand": "Gembird",
       "sku": "MS-D1-01",
       "gtin13": "8716309127622"
@@ -909,6 +978,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-21",
       "img_thumb": "/images/products/podesivo-stono-postolje-monitor-gembird-ms-d1st-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivo-stono-postolje-monitor-gembird-ms-d1st-02/",
       "brand": "Gembird",
       "sku": "MS-D1ST-02",
       "gtin13": "8716309127271"
@@ -919,9 +989,10 @@
       "price_rsd": 2399,
       "slug": "gembird-ms-table2-01-postolje-za-monitor-laptop",
       "category": "kompjuteri-i-oprema",
-      "group": "postolja-za-monitor",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2026-11-01",
       "img_thumb": "/images/products/gembird-ms-table2-01-postolje-za-monitor-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ms-table2-01-postolje-za-monitor-laptop/",
       "brand": "Gembird",
       "sku": "MS-TABLE2-01",
       "gtin13": "8716309127776"
@@ -935,6 +1006,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-08-20",
       "img_thumb": "/images/products/gembird-nbs-1f15-04-postolje-za-hladjenje-laptopa-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-nbs-1f15-04-postolje-za-hladjenje-laptopa/",
       "brand": "Gembird",
       "sku": "NBS-1F15-04",
       "gtin13": "8716309110167"
@@ -948,6 +1020,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-11-15",
       "img_thumb": "/images/products/gembird-n2000fs-postolje-za-hladjenje-laptopa-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-n2000fs-postolje-za-hladjenje-laptopa/",
       "brand": "Gembird",
       "sku": "N2000FS",
       "gtin13": "9780201379624"
@@ -961,6 +1034,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-08-20",
       "img_thumb": "/images/products/gembird-n2000iv-postolje-za-hladjenje-laptopa-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-n2000iv-postolje-za-hladjenje-laptopa/",
       "brand": "Gembird",
       "sku": "N2000IV",
       "gtin13": "6902804011697"
@@ -974,6 +1048,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-04-28",
       "img_thumb": "/images/products/gembird-nbs-1f17t-01-postolje-za-hladjenje-laptopa-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-nbs-1f17t-01-postolje-za-hladjenje-laptopa/",
       "brand": "Gembird",
       "sku": "NBS-1F17T-01",
       "gtin13": "8716309101424"
@@ -987,6 +1062,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-11-15",
       "img_thumb": "/images/products/deepcool-wind-pal-mini-postolje-za-hladjenje-laptopa-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-wind-pal-mini-postolje-za-hladjenje-laptopa/",
       "brand": "DeepCool",
       "sku": "WIND PAL MINI",
       "gtin13": "6933412775287"
@@ -997,9 +1073,10 @@
       "price_rsd": 1499,
       "slug": "gembird-ms-table-03-postolje-za-monitor-laptop",
       "category": "kompjuteri-i-oprema",
-      "group": "postolja-za-monitor",
+      "group": "nosaci-za-monitore",
       "date_added_sort": "2026-10-12",
       "img_thumb": "/images/products/gembird-ms-table-03-postolje-za-monitor-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ms-table-03-postolje-za-monitor-laptop/",
       "brand": "Gembird",
       "sku": "MS-TABLE-03",
       "gtin13": "8716309127769"
@@ -1013,6 +1090,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-29",
       "img_thumb": "/images/products/postolje-nosac-za-dva-monitora-17-32-inca-gembird-ms-d2st-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/postolje-nosac-za-dva-monitora-17-32-inca-gembird-ms-d2st-01/",
       "brand": "Gembird",
       "sku": "MS-D2ST-01",
       "gtin13": "8716309135245"
@@ -1026,6 +1104,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-11-23",
       "img_thumb": "/images/products/gembird-eg-psu3-01-produzni-kabl-sa-ups-c14-na-3-suko-uticnice-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-eg-psu3-01-produzni-kabl-sa-ups-c14-na-3-suko-uticnice/",
       "brand": "Gembird",
       "sku": "EG-PSU3-01",
       "gtin13": "8716309102674"
@@ -1039,6 +1118,7 @@
       "group": "misevi",
       "date_added_sort": "2026-05-31",
       "img_thumb": "/images/products/a4tech-bloody-r36-ultra-punjivi-bezicni-zicani-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/a4tech-bloody-r36-ultra-punjivi-bezicni-zicani-mis/",
       "brand": "A4Tech",
       "sku": "R36 ULTRA",
       "gtin13": "4711422001198"
@@ -1052,6 +1132,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-13",
       "img_thumb": "/images/products/gembird-musg-ragnar-rx400-gejmerski-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musg-ragnar-rx400-gejmerski-mis/",
       "brand": "Gembird",
       "sku": "MUSG-RAGNAR-RX400",
       "gtin13": "8716309121309"
@@ -1065,6 +1146,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-12",
       "img_thumb": "/images/products/gembird-mus-6b-02-opticki-mis-usb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-mus-6b-02-opticki-mis-usb/",
       "brand": "Gembird",
       "sku": "MUS-6B-02",
       "gtin13": "8716309121804"
@@ -1078,6 +1160,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-05-10",
       "img_thumb": "/images/products/gembird-nbs-dr1-01-rotirajuce-postolje-za-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-nbs-dr1-01-rotirajuce-postolje-za-laptop/",
       "brand": "Gembird",
       "sku": "NBS-DR1-01",
       "gtin13": "8716309132336"
@@ -1091,6 +1174,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-05-15",
       "img_thumb": "/images/products/gembird-cc-satam-data-xl-sata-3-kabl-100cm-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-cc-satam-data-xl-sata-3-kabl-100cm/",
       "brand": "Gembird",
       "sku": "CC-SATAM-DATA-XL",
       "gtin13": "8716309093408"
@@ -1104,6 +1188,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-05-15",
       "img_thumb": "/images/products/gembird-cc-satam-data-0-3m-sata-3-kabl-30cm-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-cc-satam-data-0-3m-sata-3-kabl-30cm/",
       "brand": "Gembird",
       "sku": "CC-SATAM-DATA-0.3M",
       "gtin13": "8716309097895"
@@ -1117,6 +1202,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-05-15",
       "img_thumb": "/images/products/gembird-cc-satam-data-sata-3-kabl-50cm-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-cc-satam-data-sata-3-kabl-50cm/",
       "brand": "Gembird",
       "sku": "CC-SATAM-DATA",
       "gtin13": "8716309093385"
@@ -1130,6 +1216,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-10-12",
       "img_thumb": "/images/products/gembird-cc-sata-ps-m-adapter-kabl-sata-muski-moleks-zenski-15cm-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-cc-sata-ps-m-adapter-kabl-sata-muski-moleks-zenski-15cm/",
       "brand": "Gembird",
       "sku": "CC-SATA-PS-M",
       "gtin13": "8716309086776"
@@ -1143,6 +1230,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-02-07",
       "img_thumb": "/images/products/eksterno-kuciste-2-5-inca-hdd-ssd-usb-3-0-silicon-power-armor-a30-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/eksterno-kuciste-2-5-inca-hdd-ssd-usb-3-0-silicon-power-armor-a30/",
       "brand": "Silicon Power",
       "sku": "Armor A30"
     },
@@ -1155,6 +1243,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-09-16",
       "img_thumb": "/images/products/ugreen-lp451-sklopivo-postolje-za-laptop-tablet-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-lp451-sklopivo-postolje-za-laptop-tablet/",
       "brand": "Ugreen",
       "sku": "LP451",
       "gtin13": "6957303842896"
@@ -1168,6 +1257,7 @@
       "group": "laptop-postolja",
       "date_added_sort": "2026-05-11",
       "img_thumb": "/images/products/gembird-nbs-d1-04-podesivo-postolje-za-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-nbs-d1-04-podesivo-postolje-za-laptop/",
       "brand": "Gembird",
       "sku": "NBS-D1-04",
       "gtin13": "8716309132329"
@@ -1181,6 +1271,7 @@
       "group": "tastature",
       "date_added_sort": "2026-09-14",
       "img_thumb": "/images/products/gembird-kb-u-103-pc-tastatura-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-kb-u-103-pc-tastatura/",
       "brand": "Gembird",
       "sku": "KB-U-103",
       "gtin13": "8716309083980"
@@ -1194,6 +1285,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-13",
       "img_thumb": "/images/products/stoni-drzac-ruka-za-monitor-17-32-inca-gembird-ma-d1-033-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-drzac-ruka-za-monitor-17-32-inca-gembird-ma-d1-033/",
       "brand": "Gembird",
       "sku": "MA-D1-033",
       "gtin13": "6951939631206"
@@ -1207,6 +1299,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-30",
       "img_thumb": "/images/products/stoni-nosac-postolje-za-dva-monitora-13-32-inca-gembird-ms-d2st-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-postolje-za-dva-monitora-13-32-inca-gembird-ms-d2st-02/",
       "brand": "Gembird",
       "sku": "MS-D2ST-02",
       "gtin13": "8716309135412"
@@ -1220,6 +1313,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-12-06",
       "img_thumb": "/images/products/kettz-stol-155m-stoni-nosac-za-2-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/kettz-stol-155m-stoni-nosac-za-2-monitora/",
       "brand": "Kettz",
       "sku": "STOL-155M",
       "gtin13": "8605054711821"
@@ -1233,6 +1327,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-23",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-gembird-ma-d2-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-gembird-ma-d2-01/",
       "brand": "Gembird",
       "sku": "MA-D2-01",
       "gtin13": "8716309126076"
@@ -1246,6 +1341,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-05-11",
       "img_thumb": "/images/products/gembird-ma-d3-01-stoni-nosac-3-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-d3-01-stoni-nosac-3-monitora/",
       "brand": "Gembird",
       "sku": "MA-D3-01",
       "gtin13": "8716309126267"
@@ -1259,6 +1355,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-27",
       "img_thumb": "/images/products/podesivi-stoni-drzac-za-monitor-10-32-inca-kettz-nm-k190-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-drzac-za-monitor-10-32-inca-kettz-nm-k190/",
       "brand": "Kettz",
       "sku": "NM-K190",
       "gtin13": "8605054709569"
@@ -1272,6 +1369,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-12-06",
       "img_thumb": "/images/products/kettz-stol-120m-stoni-nosac-za-monitor-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/kettz-stol-120m-stoni-nosac-za-monitor/",
       "brand": "Kettz",
       "sku": "STOL-120M",
       "gtin13": "8605054711814"
@@ -1285,6 +1383,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-10",
       "img_thumb": "/images/products/stoni-nosac-ruka-za-monitor-gembird-ma-da1-05-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-ruka-za-monitor-gembird-ma-da1-05/",
       "brand": "Gembird",
       "sku": "MA-DA1-05",
       "gtin13": "8716309127707"
@@ -1298,6 +1397,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-22",
       "img_thumb": "/images/products/stoni-nosac-za-monitor-gembird-ma-d1-03-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-monitor-gembird-ma-d1-03/",
       "brand": "Gembird",
       "sku": "MA-D1-03",
       "gtin13": "8716309127585"
@@ -1311,6 +1411,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-28",
       "img_thumb": "/images/products/podesivi-stoni-nosac-za-monitor-17-32-inca-gembird-ma-da1-04-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-za-monitor-17-32-inca-gembird-ma-da1-04/",
       "brand": "Gembird",
       "sku": "MA-DA1-04",
       "gtin13": "8716309135429"
@@ -1324,6 +1425,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-23",
       "img_thumb": "/images/products/podesivi-stoni-nosac-ruka-za-monitor-17-32-inca-gembird-ma-da1-055-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-ruka-za-monitor-17-32-inca-gembird-ma-da1-055/",
       "brand": "Gembird",
       "sku": "MA-DA1-055",
       "gtin13": "6951939631190"
@@ -1337,6 +1439,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-05-02",
       "img_thumb": "/images/products/gembird-ma-da1p-01-stoni-nosac-za-monitor-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-da1p-01-stoni-nosac-za-monitor/",
       "brand": "Gembird",
       "sku": "MA-DA1P-01",
       "gtin13": "8716309126137"
@@ -1350,6 +1453,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-21",
       "img_thumb": "/images/products/stoni-nosac-za-monitor-gembird-ma-da1-03-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-monitor-gembird-ma-da1-03/",
       "brand": "Gembird",
       "sku": "MA-DA1-03",
       "gtin13": "8716309127417"
@@ -1363,6 +1467,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-24",
       "img_thumb": "/images/products/stoni-nosac-za-monitor-gembird-ma-d1-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-monitor-gembird-ma-d1-01/",
       "brand": "Gembird",
       "sku": "MA-D1-01",
       "gtin13": "8716309126069"
@@ -1376,6 +1481,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-11-01",
       "img_thumb": "/images/products/gembird-ma-da3-02-stoni-nosac-za-monitor-laptop-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-da3-02-stoni-nosac-za-monitor-laptop/",
       "brand": "Gembird",
       "sku": "MA-DA3-02",
       "gtin13": "8716309127653"
@@ -1389,6 +1495,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-27",
       "img_thumb": "/images/products/podesivi-dupli-stoni-nosac-za-dva-monitora-10-32-inca-kettz-nm-k290-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-dupli-stoni-nosac-za-dva-monitora-10-32-inca-kettz-nm-k290/",
       "brand": "Kettz",
       "sku": "NM-K290",
       "gtin13": "8605054709576"
@@ -1402,6 +1509,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-14",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-gembird-ma-da2-05-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-gembird-ma-da2-05/",
       "brand": "Gembird",
       "sku": "MA-DA2-05",
       "gtin13": "8716309127714"
@@ -1415,6 +1523,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-31",
       "img_thumb": "/images/products/podesivi-stoni-nosac-ruka-za-monitor-gembird-ma-da1-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-ruka-za-monitor-gembird-ma-da1-02/",
       "brand": "Gembird",
       "sku": "MA-DA1-02",
       "gtin13": "8716309126090"
@@ -1428,6 +1537,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-11",
       "img_thumb": "/images/products/stoni-nosac-za-monitor-laptop-gembird-ma-da-03-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-monitor-laptop-gembird-ma-da-03/",
       "brand": "Gembird",
       "sku": "MA-DA-03",
       "gtin13": "8716309126083"
@@ -1441,6 +1551,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-21",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-gembird-ma-da2-06-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-gembird-ma-da2-06/",
       "brand": "Gembird",
       "sku": "MA-DA2-06",
       "gtin13": "8716309124485"
@@ -1454,6 +1565,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-03",
       "img_thumb": "/images/products/podesivi-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-da2p-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-da2p-01/",
       "brand": "Gembird",
       "sku": "MA-DA2P-01",
       "gtin13": "8716309126144"
@@ -1467,6 +1579,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-02",
       "img_thumb": "/images/products/podesivi-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-da2p-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-za-dva-monitora-17-32-inca-gembird-ma-da2p-02/",
       "brand": "Gembird",
       "sku": "MA-DA2P-02",
       "gtin13": "8716309135351"
@@ -1480,6 +1593,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-22",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-sa-usb-gembird-ma-da2u-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-sa-usb-gembird-ma-da2u-01/",
       "brand": "Gembird",
       "sku": "MA-DA2U-01",
       "gtin13": "8716309135368"
@@ -1493,6 +1607,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-14",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-gembird-ma-da2-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-gembird-ma-da2-02/",
       "brand": "Gembird",
       "sku": "MA-DA2-02",
       "gtin13": "8716309126106"
@@ -1506,6 +1621,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-14",
       "img_thumb": "/images/products/stoni-nosac-za-2-monitora-gembird-ma-d2-03-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-2-monitora-gembird-ma-d2-03/",
       "brand": "Gembird",
       "sku": "MA-D2-03",
       "gtin13": "8716309128155"
@@ -1519,6 +1635,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-29",
       "img_thumb": "/images/products/podesivi-stoni-nosac-za-monitor-17-32-inca-sa-usb-gembird-ma-da1u-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/podesivi-stoni-nosac-za-monitor-17-32-inca-sa-usb-gembird-ma-da1u-01/",
       "brand": "Gembird",
       "sku": "MA-DA1U-01",
       "gtin13": "8716309135375"
@@ -1532,6 +1649,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-21",
       "img_thumb": "/images/products/stoni-nosac-za-monitor-gembird-ma-da1p-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-nosac-za-monitor-gembird-ma-da1p-02/",
       "brand": "Gembird",
       "sku": "MA-DA1P-02",
       "gtin13": "8716309122399"
@@ -1545,6 +1663,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-02-19",
       "img_thumb": "/images/products/stoni-vertikalni-nosac-za-dva-monitora-gembird-ma-d2-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/stoni-vertikalni-nosac-za-dva-monitora-gembird-ma-d2-02/",
       "brand": "Gembird",
       "sku": "MA-D2-02",
       "gtin13": "8716309127592"
@@ -1558,6 +1677,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2025-12-22",
       "img_thumb": "/images/products/univerzalno-stono-postolje-za-monitor-13-32-inca-gembird-ms-d1st-04-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/univerzalno-stono-postolje-za-monitor-13-32-inca-gembird-ms-d1st-04/",
       "brand": "Gembird",
       "sku": "MS-D1ST-04",
       "gtin13": "8716309135405"
@@ -1571,6 +1691,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-09-02",
       "img_thumb": "/images/products/gembird-uhb-u2p4-02-usb-2-0-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-uhb-u2p4-02-usb-2-0-hub-4-porta/",
       "brand": "Gembird",
       "sku": "UHB-U2P4-02",
       "gtin13": "9780201379617"
@@ -1584,6 +1705,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-01-26",
       "img_thumb": "/images/products/usb-2-0-univerzalni-citac-memorijskih-kartica-gembird-fd2-allin1-blk-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-2-0-univerzalni-citac-memorijskih-kartica-gembird-fd2-allin1-blk/",
       "brand": "Gembird",
       "sku": "FD2-ALLIN1-BLK",
       "gtin13": "9780201376944"
@@ -1597,6 +1719,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-01-17",
       "img_thumb": "/images/products/usb-docking-stanica-za-sata-hard-diskove-gembird-hd32-u3s-2-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-docking-stanica-za-sata-hard-diskove-gembird-hd32-u3s-2/",
       "brand": "Gembird",
       "sku": "HD32-U3S-2",
       "gtin13": "8716309084734"
@@ -1610,6 +1733,7 @@
       "group": "hdd-ssd-oprema",
       "date_added_sort": "2026-02-01",
       "img_thumb": "/images/products/usb-3-0-eksterno-kuciste-m2-sata-ssd-gembird-ee2280-u3c-01-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-3-0-eksterno-kuciste-m2-sata-ssd-gembird-ee2280-u3c-01/",
       "brand": "Gembird",
       "sku": "EE2280-U3C-01",
       "gtin13": "8716309100823"
@@ -1623,6 +1747,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-12-05",
       "img_thumb": "/images/products/ugreen-cr113-usb-3-0-hub-4-porta-1m-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cr113-usb-3-0-hub-4-porta-1m/",
       "brand": "UGREEN",
       "sku": "CR113",
       "gtin13": "6957303822911"
@@ -1636,6 +1761,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-03-23",
       "img_thumb": "/images/products/ugreen-cm219-50985-usb-3-0-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cm219-50985-usb-3-0-hub-4-porta/",
       "brand": "UGREEN",
       "sku": "CM219-50985",
       "gtin13": "6941876228515"
@@ -1649,6 +1775,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-11-30",
       "img_thumb": "/images/products/cudy-uh40a-usb-3-0-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/cudy-uh40a-usb-3-0-hub-4-porta/",
       "brand": "Cudy",
       "sku": "UH40A",
       "gtin13": "6971690794057"
@@ -1662,6 +1789,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-03-23",
       "img_thumb": "/images/products/ugreen-cm219-25851-usb-3-0-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cm219-25851-usb-3-0-hub-4-porta/",
       "brand": "UGREEN",
       "sku": "CM219-25851",
       "gtin13": "6957303859856"
@@ -1675,6 +1803,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-10-16",
       "img_thumb": "/images/products/ugreen-cm653-15548-usb-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cm653-15548-usb-hub-4-porta/",
       "brand": "Ugreen",
       "sku": "CM653 15548",
       "gtin13": "6941876215485"
@@ -1688,6 +1817,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-10-16",
       "img_thumb": "/images/products/ugreen-cm416-usb-hub-4-porta-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cm416-usb-hub-4-porta/",
       "brand": "Ugreen",
       "sku": "CM416",
       "gtin13": "6957303819157"
@@ -1701,6 +1831,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-13",
       "img_thumb": "/images/products/usb-3-0-citac-memorijskih-kartica-sd-microsd-ugreen-cm104-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-3-0-citac-memorijskih-kartica-sd-microsd-ugreen-cm104/",
       "brand": "UGREEN",
       "sku": "CM104",
       "gtin13": "6957303847525"
@@ -1714,6 +1845,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-14",
       "img_thumb": "/images/products/usb-3-0-citac-memorijskih-kartica-sd-microsd-cf-ms-ugreen-cr125-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-3-0-citac-memorijskih-kartica-sd-microsd-cf-ms-ugreen-cr125/",
       "brand": "Ugreen",
       "sku": "CR125",
       "gtin13": "6957303833337"
@@ -1727,6 +1859,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-12-20",
       "img_thumb": "/images/products/ugreen-cr127-usb-3-0-citac-memorijskih-kartica-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-cr127-usb-3-0-citac-memorijskih-kartica/",
       "brand": "Ugreen",
       "sku": "CR127",
       "gtin13": "6957303822508"
@@ -1740,6 +1873,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-14",
       "img_thumb": "/images/products/usb-3-0-citac-memorijskih-kartica-sd-microsd-ugreen-cm264-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-3-0-citac-memorijskih-kartica-sd-microsd-ugreen-cm264/",
       "brand": "UGREEN",
       "sku": "CM264",
       "gtin13": "6957303867226"
@@ -1753,6 +1887,7 @@
       "group": "bluetooth-adapteri",
       "date_added_sort": "2026-03-05",
       "img_thumb": "/images/products/bluetooth-5-0-usb-adapter-ugreen-cm390-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/bluetooth-5-0-usb-adapter-ugreen-cm390/",
       "brand": "Ugreen",
       "sku": "CM390",
       "gtin13": "6957303888894"
@@ -1766,6 +1901,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-12",
       "img_thumb": "/images/products/usb-fles-memorija-128-gb-mediarange-mr913-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-fles-memorija-128-gb-mediarange-mr913/",
       "brand": "MediaRange",
       "sku": "MR913",
       "gtin13": "4260664870403"
@@ -1779,6 +1915,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-12",
       "img_thumb": "/images/products/usb-fles-memorija-128-gb-mediarange-mr918-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-fles-memorija-128-gb-mediarange-mr918/",
       "brand": "MediaRange",
       "sku": "MR918",
       "gtin13": "4260283118878"
@@ -1792,6 +1929,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-09-13",
       "img_thumb": "/images/products/teamgroup-c186-usb-fles-memorija-128gb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/teamgroup-c186-usb-fles-memorija-128gb/",
       "brand": "TeamGroup",
       "sku": "C186",
       "gtin13": "765441043190"
@@ -1805,6 +1943,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-11-05",
       "img_thumb": "/images/products/mediarange-mr1902-usb-fles-memorija-128gb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/mediarange-mr1902-usb-fles-memorija-128gb/",
       "brand": "MediaRange",
       "sku": "MR1902",
       "gtin13": "4260664872061"
@@ -1818,6 +1957,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-03-20",
       "img_thumb": "/images/products/mediarange-mr1905-1-usb-fles-memorija-1-tb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/mediarange-mr1905-1-usb-fles-memorija-1-tb/",
       "brand": "MediaRange",
       "sku": "MR1905-1",
       "gtin13": "4260664879718"
@@ -1831,6 +1971,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-09-12",
       "img_thumb": "/images/products/teamgroup-c186-usb-fles-memorija-256gb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/teamgroup-c186-usb-fles-memorija-256gb/",
       "brand": "TeamGroup",
       "sku": "C186",
       "gtin13": "765441043190"
@@ -1844,6 +1985,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-09-13",
       "img_thumb": "/images/products/teamgroup-s5-usb-fles-memorija-256gb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/teamgroup-s5-usb-fles-memorija-256gb/",
       "brand": "TeamGroup",
       "sku": "S5 TS53256GB01",
       "gtin13": "4711430806693"
@@ -1857,6 +1999,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-03-20",
       "img_thumb": "/images/products/mediarange-mr1903-usb-fles-memorija-256-gb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/mediarange-mr1903-usb-fles-memorija-256-gb/",
       "brand": "MediaRange",
       "sku": "MR1903",
       "gtin13": "4260664872085"
@@ -1870,6 +2013,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-12",
       "img_thumb": "/images/products/usb-fles-memorija-32-gb-mediarange-mr916-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-fles-memorija-32-gb-mediarange-mr916/",
       "brand": "MediaRange",
       "sku": "MR916",
       "gtin13": "4260283113415"
@@ -1883,6 +2027,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-12",
       "img_thumb": "/images/products/usb-fles-memorija-64-gb-mediarange-mr917-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-fles-memorija-64-gb-mediarange-mr917/",
       "brand": "MediaRange",
       "sku": "MR917",
       "gtin13": "4260664870410"
@@ -1896,6 +2041,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-14",
       "img_thumb": "/images/products/usb-a-usb-c-citac-licnih-karata-sim-kartica-kettz-ktz-cr230ac-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-a-usb-c-citac-licnih-karata-sim-kartica-kettz-ktz-cr230ac/",
       "brand": "Kettz",
       "sku": "KTZ-CR230AC",
       "gtin13": "8605054711562"
@@ -1909,6 +2055,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-12",
       "img_thumb": "/images/products/gembird-mus-gu-02-usb-laserski-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-mus-gu-02-usb-laserski-mis/",
       "brand": "Gembird",
       "sku": "MUS-GU-02",
       "gtin13": "8716309117692"
@@ -1922,6 +2069,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-19",
       "img_thumb": "/images/products/gembird-mus-6b-01-usb-opticki-mis-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-mus-6b-01-usb-opticki-mis/",
       "brand": "Gembird",
       "sku": "MUS-6B-01",
       "gtin13": "8716309104296"
@@ -1935,6 +2083,7 @@
       "group": "tastature",
       "date_added_sort": "2026-11-02",
       "img_thumb": "/images/products/gembird-kb-u-103-yu-usb-tastatura-srb-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-kb-u-103-yu-usb-tastatura-srb/",
       "brand": "Gembird",
       "sku": "KB-U-103-YU",
       "gtin13": "8716309121538"
@@ -1948,6 +2097,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-02-01",
       "img_thumb": "/images/products/usb-citac-licne-karte-memorijske-kartice-gembird-crdr-ct405-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-citac-licne-karte-memorijske-kartice-gembird-crdr-ct405/",
       "brand": "Gembird",
       "sku": "CRDR-CT405",
       "gtin13": "8609262521326"
@@ -1961,6 +2111,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-01-31",
       "img_thumb": "/images/products/usb-citac-licnih-karata-gembird-crdr-ct400-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-citac-licnih-karata-gembird-crdr-ct400/",
       "brand": "Gembird",
       "sku": "CRDR-CT400",
       "gtin13": "8609252403724"
@@ -1974,6 +2125,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-01-20",
       "img_thumb": "/images/products/usb-citac-licnih-karata-sim-kartica-kettz-ktz-cr100a-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-citac-licnih-karata-sim-kartica-kettz-ktz-cr100a/",
       "brand": "Kettz",
       "sku": "KTZ-CR100A",
       "gtin13": "8605054711555"
@@ -1987,6 +2139,7 @@
       "group": "misevi",
       "date_added_sort": "2026-12-12",
       "img_thumb": "/images/products/gembird-musw-4bsc-01-usb-c-bezicni-mis-necujni-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-musw-4bsc-01-usb-c-bezicni-mis-necujni/",
       "brand": "Gembird",
       "sku": "MUSW-4BSC-01",
       "gtin13": "8716309119061"
@@ -2000,6 +2153,7 @@
       "group": "usb-fles-memorije",
       "date_added_sort": "2026-02-12",
       "img_thumb": "/images/products/usb-c-fles-memorija-256-gb-mediarange-mr1955-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/usb-c-fles-memorija-256-gb-mediarange-mr1955/",
       "brand": "MediaRange",
       "sku": "MR1955",
       "gtin13": "4260664871271"
@@ -2013,6 +2167,7 @@
       "group": "usb-hubovi",
       "date_added_sort": "2026-12-05",
       "img_thumb": "/images/products/gembird-a-cm-hdmif-05-usb-c-hub-hdmi-usb-3-0-pd-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-a-cm-hdmif-05-usb-c-hub-hdmi-usb-3-0-pd/",
       "brand": "Gembird",
       "sku": "A-CM-HDMIF-05",
       "gtin13": "8609282517842"
@@ -2026,6 +2181,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-09-14",
       "img_thumb": "/images/products/gembird-uhb-cr3-02-usb-c-citac-memorijskih-kartica-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-uhb-cr3-02-usb-c-citac-memorijskih-kartica/",
       "brand": "Gembird",
       "sku": "UHB-CR3-02",
       "gtin13": "8716309100793"
@@ -2039,6 +2195,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-24",
       "img_thumb": "/images/products/gembird-fancase2-kuler-za-pc-kuciste-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-fancase2-kuler-za-pc-kuciste/",
       "brand": "Gembird",
       "sku": "FANCASE2",
       "gtin13": "8716309033329"
@@ -2052,6 +2209,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-11-24",
       "img_thumb": "/images/products/gembird-fancase2-ball-kuler-za-pc-kuciste-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-fancase2-ball-kuler-za-pc-kuciste/",
       "brand": "Gembird",
       "sku": "FANCASE2/BALL",
       "gtin13": "8716309033336"
@@ -2065,6 +2223,7 @@
       "group": "hladjenje",
       "date_added_sort": "2026-09-04",
       "img_thumb": "/images/products/deepcool-fd12-v2-kuler-za-pc-kuciste-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/deepcool-fd12-v2-kuler-za-pc-kuciste/",
       "brand": "DeepCool",
       "sku": "FD12 V2",
       "gtin13": "6933412785385"
@@ -2078,6 +2237,7 @@
       "group": "citaci-kartica",
       "date_added_sort": "2026-03-16",
       "img_thumb": "/images/products/vertikalni-usb-citac-licnih-karata-sim-kartica-kettz-ktz-cr400a-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/vertikalni-usb-citac-licnih-karata-sim-kartica-kettz-ktz-cr400a/",
       "brand": "Kettz",
       "sku": "KTZ-CR400A",
       "gtin13": "8605054711579"
@@ -2091,6 +2251,7 @@
       "group": "dzojstici-i-volani",
       "date_added_sort": "2025-12-11",
       "img_thumb": "/images/products/volan-pedale-za-pc-gembird-str-shockforce-ii-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/volan-pedale-za-pc-gembird-str-shockforce-ii/",
       "brand": "Gembird",
       "sku": "STR-ShockForce-II",
       "gtin13": "11223355669"
@@ -2104,6 +2265,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-04-29",
       "img_thumb": "/images/products/gembird-ma-wa1-01-zidni-nosac-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-wa1-01-zidni-nosac-monitora/",
       "brand": "Gembird",
       "sku": "MA-WA1-01",
       "gtin13": "8716309106887"
@@ -2117,6 +2279,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-26",
       "img_thumb": "/images/products/zidni-nosac-ruka-za-monitor-gembird-ma-wa1-02-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/zidni-nosac-ruka-za-monitor-gembird-ma-wa1-02/",
       "brand": "Gembird",
       "sku": "MA-WA1-02",
       "gtin13": "8716309126113"
@@ -2130,6 +2293,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-04-10",
       "img_thumb": "/images/products/gembird-ma-wa2-01-zidni-nosac-za-2-monitora-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/gembird-ma-wa2-01-zidni-nosac-za-2-monitora/",
       "brand": "Gembird",
       "sku": "MA-WA2-01",
       "gtin13": "8716309126120"
@@ -2143,6 +2307,7 @@
       "group": "nosaci-za-monitore",
       "date_added_sort": "2026-01-09",
       "img_thumb": "/images/products/zidni-zglobni-nosac-za-monitor-kettz-tvn-4003-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/zidni-zglobni-nosac-za-monitor-kettz-tvn-4003/",
       "brand": "Kettz",
       "sku": "TVN-4003",
       "gtin13": "8605054704878"
@@ -2156,6 +2321,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-11-02",
       "img_thumb": "/images/products/ugreen-lp124-40354-cicak-traka-organizator-kablova-2m-01-thumb.webp",
+      "url": "/pages/products/kompjuteri-i-oprema/ugreen-lp124-40354-cicak-traka-organizator-kablova-2m/",
       "brand": "Ugreen",
       "sku": "LP124 (40354)",
       "gtin13": "6957303843541"

@@ -1,3 +1,15 @@
+// KUPIFY — javna pretraga proizvoda
+//
+// ŠTA OVAJ FAJL RADI
+// - Učitava indeks /pages/search/index.json, rangira rezultate i prikazuje kartice.
+// - Koristi putanju iz indeksa, uz staru putanju za zapise bez važećeg url polja.
+// - Zavisnosti: elementi stranice pretrage, Fetch API i Location API.
+//
+// CHANGELOG
+// 2026-12-27
+// - Lokalni pregled prihvata ravni URL pod /proizvod/.
+// - Kartica koristi URL iz indeksa i podržava stariji indeks bez polja url.
+//
 (function () {
   "use strict";
   const qs = (s, r = document) => r.querySelector(s);
@@ -59,7 +71,10 @@
 
   // HTML jedne kartice (isti markup/klase kao u kategorijama)
   function buildCardHTML(p) {
-    const href = `/pages/products/${encodeURIComponent(p.category)}/${encodeURIComponent(p.slug)}/`;
+    // Indeks daje lokalnu putanju; stariji zapis i dalje koristi kategoriju i slug.
+    const href = typeof p.url === "string" && /^\/(?:pages\/(?:[a-z0-9-]+\/)+|proizvod\/[a-z0-9-]+\/)$/.test(p.url)
+      ? p.url
+      : `/pages/products/${encodeURIComponent(p.category)}/${encodeURIComponent(p.slug)}/`;
     const img = p.img_thumb
       ? `<img class="product-img" src="${p.img_thumb}" alt="${p.name || ""}"
             loading="lazy" decoding="async" width="150" height="150"

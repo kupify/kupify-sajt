@@ -12,6 +12,7 @@
       "group": "kamere",
       "date_added_sort": "2026-09-26",
       "img_thumb": "/images/products/pioneer-vrec-150md-auto-dvr-kamera-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/pioneer-vrec-150md-auto-dvr-kamera/",
       "brand": "Pioneer",
       "sku": "VREC-150MD",
       "gtin13": "4988028487378"
@@ -25,6 +26,7 @@
       "group": "kamere",
       "date_added_sort": "2026-09-23",
       "img_thumb": "/images/products/pioneer-vrec-z710sh-auto-dvr-kamera-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/pioneer-vrec-z710sh-auto-dvr-kamera/",
       "brand": "Pioneer",
       "sku": "VREC-Z710SH",
       "gtin13": "4988028501333"
@@ -38,6 +40,7 @@
       "group": "auto-antene",
       "date_added_sort": "2026-03-08",
       "img_thumb": "/images/products/auto-fm-antena-unutrasnja-kettz-kt-aa02-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/auto-fm-antena-unutrasnja-kettz-kt-aa02/",
       "brand": "Kettz",
       "sku": "KT-AA02",
       "gtin13": "8606018836741"
@@ -51,6 +54,7 @@
       "group": "auto-antene",
       "date_added_sort": "2026-03-08",
       "img_thumb": "/images/products/auto-fm-antena-unutrasnja-kettz-kt-aa10-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/auto-fm-antena-unutrasnja-kettz-kt-aa10/",
       "brand": "Kettz",
       "sku": "KT-AA10",
       "gtin13": "8605054704229"
@@ -64,6 +68,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-08",
       "img_thumb": "/images/products/bluetooth-audio-prijemnik-auto-handsfree-ugreen-cm309-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-audio-prijemnik-auto-handsfree-ugreen-cm309/",
       "brand": "Ugreen",
       "sku": "CM309",
       "gtin13": "6957303876013"
@@ -77,6 +82,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-08-21",
       "img_thumb": "/images/products/ugreen-cm723-35002-bluetooth-handsfree-auto-prijemnik-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/ugreen-cm723-35002-bluetooth-handsfree-auto-prijemnik/",
       "brand": "UGREEN",
       "sku": "35002",
       "gtin13": "6941876230020"
@@ -90,6 +96,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-09",
       "img_thumb": "/images/products/bluetooth-audio-prijemnik-mp3-plejer-xo-bcc15-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-audio-prijemnik-mp3-plejer-xo-bcc15/",
       "brand": "XO",
       "sku": "BCC15",
       "gtin13": "6920680856480"
@@ -103,6 +110,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-09",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-mp3-plejer-xo-bcc16-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-mp3-plejer-xo-bcc16/",
       "brand": "XO",
       "sku": "BCC16",
       "gtin13": "6920680856497"
@@ -116,6 +124,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-11",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-xo-bcc08-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-xo-bcc08/",
       "brand": "XO",
       "sku": "BCC08",
       "gtin13": "6920680835485"
@@ -129,6 +138,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-11",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-xo-bcc10-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-xo-bcc10/",
       "brand": "XO",
       "sku": "BCC10",
       "gtin13": "6920680835508"
@@ -142,6 +152,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-10",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-xo-bcc09-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-xo-bcc09/",
       "brand": "XO",
       "sku": "BCC09",
       "gtin13": "6920680835492"
@@ -155,6 +166,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-15",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-kettz-paya-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-kettz-paya/",
       "brand": "Kettz",
       "sku": "Paya",
       "gtin13": "8605054711586"
@@ -168,6 +180,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-16",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-kettz-floyd-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-kettz-floyd/",
       "brand": "Kettz",
       "sku": "Floyd",
       "gtin13": "8605054711609"
@@ -181,6 +194,7 @@
       "group": "auto-audio-adapteri",
       "date_added_sort": "2026-03-15",
       "img_thumb": "/images/products/bluetooth-fm-transmiter-usb-punjac-kettz-yare-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/bluetooth-fm-transmiter-usb-punjac-kettz-yare/",
       "brand": "Kettz",
       "sku": "Yare",
       "gtin13": "8605054711593"
@@ -194,6 +208,7 @@
       "group": "usb-punjaci",
       "date_added_sort": "2026-12-22",
       "img_thumb": "/images/products/gembird-ta-uc-ac2pdqc38-car-01-usb-auto-punjac-qc3-0-pd-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/gembird-ta-uc-ac2pdqc38-car-01-usb-auto-punjac-qc3-0-pd/",
       "brand": "Gembird",
       "sku": "TA-UC-AC2PDQC38-CAR-01",
       "gtin13": "8716309129671"
@@ -207,6 +222,7 @@
       "group": "drzaci-za-telefone-i-tablete",
       "date_added_sort": "2026-02-27",
       "img_thumb": "/images/products/drzac-tableta-za-naslon-auto-sedista-gembird-ta-chhr-02-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/drzac-tableta-za-naslon-auto-sedista-gembird-ta-chhr-02/",
       "brand": "Gembird",
       "sku": "TA-CHHR-02",
       "gtin13": "8716309087278"
@@ -220,6 +236,7 @@
       "group": "usb-punjaci",
       "date_added_sort": "2026-11-28",
       "img_thumb": "/images/products/gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/gembird-ta-u2qc3-car-01-dupli-usb-auto-punjac-36w/",
       "brand": "Gembird",
       "sku": "TA-U2QC3-CAR-01",
       "gtin13": "8716309119412"
@@ -233,6 +250,7 @@
       "group": "auto-zvucnici",
       "date_added_sort": "2026-11-23",
       "img_thumb": "/images/products/alpine-sxe-0825s-auto-zvucnici-dvosistemski-koaksijalni-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/alpine-sxe-0825s-auto-zvucnici-dvosistemski-koaksijalni/",
       "brand": "Alpine",
       "sku": "SXE-0825S",
       "gtin13": "4958043515561"
@@ -246,6 +264,7 @@
       "group": "drzaci-za-telefone-i-tablete",
       "date_added_sort": "2026-05-31",
       "img_thumb": "/images/products/gembird-ta-chwav-01-gravitacioni-drzac-za-telefon-za-auto-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/gembird-ta-chwav-01-gravitacioni-drzac-za-telefon-za-auto/",
       "brand": "Gembird",
       "sku": "TA-CHWAV-01",
       "gtin13": "8716309125550"
@@ -259,6 +278,7 @@
       "group": "kablovi-i-adapteri",
       "date_added_sort": "2026-12-24",
       "img_thumb": "/images/products/kettz-rk-kt6m-av-kabl-rikverc-kamere-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/kettz-rk-kt6m-av-kabl-rikverc-kamere/",
       "brand": "Kettz",
       "sku": "RK-KT6M",
       "gtin13": "8605054711098"
@@ -272,6 +292,7 @@
       "group": "led-rasveta",
       "date_added_sort": "2026-11-10",
       "img_thumb": "/images/products/auxito-5-lgx-app-1t5-led-ambijentalno-osvetljenje-za-auto-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/auxito-5-lgx-app-1t5-led-ambijentalno-osvetljenje-za-auto/",
       "brand": "AUXITO",
       "sku": "5-LGX-APP-1T5",
       "gtin13": "6978771030233"
@@ -285,6 +306,7 @@
       "group": "led-rasveta",
       "date_added_sort": "2026-11-10",
       "img_thumb": "/images/products/auxito-lgx-1t2-2m-led-usb-ambijentalno-osvetljenje-za-auto-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/auxito-lgx-1t2-2m-led-usb-ambijentalno-osvetljenje-za-auto/",
       "brand": "AUXITO",
       "sku": "LGX-1T2-2M",
       "gtin13": "6978771030240"
@@ -298,6 +320,7 @@
       "group": "drzaci-za-telefone-i-tablete",
       "date_added_sort": "2026-06-21",
       "img_thumb": "/images/products/xo-c82-magnetni-drzac-za-telefon-auto-ventilaciju-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/xo-c82-magnetni-drzac-za-telefon-auto-ventilaciju/",
       "brand": "XO",
       "sku": "C82",
       "gtin13": "6920680879571"
@@ -311,6 +334,7 @@
       "group": "drzaci-za-telefone-i-tablete",
       "date_added_sort": "2025-12-10",
       "img_thumb": "/images/products/magnetni-drzac-za-telefon-za-auto-ventilaciju-gembird-ta-chm-03-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/magnetni-drzac-za-telefon-za-auto-ventilaciju-gembird-ta-chm-03/",
       "brand": "Gembird",
       "sku": "TA-CHM-03",
       "gtin13": "8979812154589"
@@ -324,6 +348,7 @@
       "group": "monitori",
       "date_added_sort": "2026-03-18",
       "img_thumb": "/images/products/lcd-528-auto-monitor-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/lcd-528-auto-monitor/",
       "brand": "Velteh",
       "sku": "LCD-528",
       "gtin13": "8606018839773"
@@ -337,6 +362,7 @@
       "group": "",
       "date_added_sort": "2026-05-10",
       "img_thumb": "/images/products/tes-line-5l-plasticni-kanister-za-gorivo-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/tes-line-5l-plasticni-kanister-za-gorivo/",
       "brand": "Tes Line",
       "sku": "2RO0530",
       "gtin13": "8606100617449"
@@ -350,6 +376,7 @@
       "group": "",
       "date_added_sort": "2026-05-07",
       "img_thumb": "/images/products/tes-line-10l-plasticni-kanister-za-gorivo-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/tes-line-10l-plasticni-kanister-za-gorivo/",
       "brand": "Tes Line",
       "sku": "2RO1030",
       "gtin13": "8606102037641"
@@ -363,6 +390,7 @@
       "group": "",
       "date_added_sort": "2026-05-07",
       "img_thumb": "/images/products/tes-line-20l-plasticni-kanister-za-gorivo-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/tes-line-20l-plasticni-kanister-za-gorivo/",
       "brand": "Tes Line",
       "sku": "2RO2030",
       "gtin13": "8606106885767"
@@ -376,6 +404,7 @@
       "group": "",
       "date_added_sort": "2025-12-10",
       "img_thumb": "/images/products/klocne-stubici-podupiraci-za-automobil-big-red-3t-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/klocne-stubici-podupiraci-za-automobil-big-red-3t/",
       "brand": "Big Red",
       "gtin13": "4260109136925"
     },
@@ -388,6 +417,7 @@
       "group": "kamere",
       "date_added_sort": "2026-03-17",
       "img_thumb": "/images/products/rikverc-parking-kamera-za-automobil-hd-609-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/rikverc-parking-kamera-za-automobil-hd-609/",
       "brand": "Velteh",
       "sku": "HD-609",
       "gtin13": "8606018833047"
@@ -401,6 +431,7 @@
       "group": "kamere",
       "date_added_sort": "2026-03-17",
       "img_thumb": "/images/products/rikverc-parking-kamera-za-automobil-kettz-kt-rk038-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/rikverc-parking-kamera-za-automobil-kettz-kt-rk038/",
       "brand": "Kettz",
       "sku": "KT-RK038",
       "gtin13": "8605054700801"
@@ -414,6 +445,7 @@
       "group": "",
       "date_added_sort": "2025-12-24",
       "img_thumb": "/images/products/sklopiva-mehanicka-barijera-gembird-smart-parking-rampa-4-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/sklopiva-mehanicka-barijera-gembird-smart-parking-rampa-4/",
       "brand": "Gembird",
       "sku": "SMART-PARKING-RAMPA-4",
       "gtin13": "8606519444445"
@@ -427,6 +459,7 @@
       "group": "",
       "date_added_sort": "2025-12-24",
       "img_thumb": "/images/products/sklopiva-mehanicka-barijera-gembird-smart-parking-rampa-6-01-thumb.webp",
+      "url": "/pages/products/auto-oprema/sklopiva-mehanicka-barijera-gembird-smart-parking-rampa-6/",
       "brand": "Gembird",
       "sku": "SMART-PARKING-RAMPA-6",
       "gtin13": "8606519444452"

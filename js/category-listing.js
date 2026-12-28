@@ -1,3 +1,15 @@
+// KUPIFY — prikaz proizvoda u kategorijama i SEO grupama
+//
+// ŠTA OVAJ FAJL RADI
+// - Učitava kartice matične kategorije, primenjuje filter grupe, sortiranje i paginaciju.
+// - Koristi URL kartice iz JSON-a, uz postojeću putanju za starije zapise.
+// - Zavisnosti: elementi listing stranice, kategorijski cards/data.json i Fetch API.
+//
+// CHANGELOG
+// 2026-12-27
+// - Lokalni pregled prihvata ravni URL pod /proizvod/.
+// - Link kartice koristi url iz zapisa u kategoriji i SEO grupi.
+//
 (function () {
   "use strict";
 
@@ -108,9 +120,12 @@
     return list;
   }
 
+  // HTML kartice koristi lokalnu putanju iz zapisa, uz rezervu za stariji JSON.
   function buildCardHTML(p, category) {
     const name = p.name || "";
-    const href = `/pages/products/${encodeURIComponent(category)}/${encodeURIComponent(p.slug)}/`;
+    const href = typeof p.url === "string" && /^\/(?:pages\/(?:[a-z0-9-]+\/)+|proizvod\/[a-z0-9-]+\/)$/.test(p.url)
+      ? p.url
+      : `/pages/products/${encodeURIComponent(category)}/${encodeURIComponent(p.slug)}/`;
     const price = formatPriceRSD(p.price_rsd);
     const img = p.img_thumb || "";
     const imgTag = img
