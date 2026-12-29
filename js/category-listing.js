@@ -3,9 +3,14 @@
 // ŠTA OVAJ FAJL RADI
 // - Učitava kartice matične kategorije, primenjuje filter grupe, sortiranje i paginaciju.
 // - Koristi URL kartice iz JSON-a, uz postojeću putanju za starije zapise.
-// - Zavisnosti: elementi listing stranice, kategorijski cards/data.json i Fetch API.
+// - Zavisnosti: elementi listing stranice, kategorijski JSON kartica i Fetch API.
 //
 // CHANGELOG
+// 2026-12-28
+// - Flat listing čita matičnu kategoriju i URL kartica iz HTML-a, uz postojeću legacy rezervu.
+// - Escaping putanje slike čuva granice atributa kartice.
+// - Dokumentovane su granice čitanja kategorije, paginacije i sinhronizacije stanja.
+//
 // 2026-12-27
 // - Lokalni pregled prihvata ravni URL pod /proizvod/.
 // - Link kartice koristi url iz zapisa u kategoriji i SEO grupi.
@@ -58,6 +63,7 @@
     grid.setAttribute("aria-busy", on ? "true" : "false");
   };
 
+  // Iz putanje listing stranice čita matičnu kategoriju za izbor JSON kartica.
   function getCategoryFromPath() {
     const parts = location.pathname.split("/").filter(Boolean);
     const i = parts.indexOf("products");
@@ -129,7 +135,7 @@
     const price = formatPriceRSD(p.price_rsd);
     const img = p.img_thumb || "";
     const imgTag = img
-      ? `<img class="product-img" src="${img}" alt="${esc(name)}" loading="lazy" decoding="async" width="150" height="150" onerror="this.style.display='none';">`
+      ? `<img class="product-img" src="${esc(img)}" alt="${esc(name)}" loading="lazy" decoding="async" width="150" height="150" onerror="this.style.display='none';">`
       : "";
     return `
       <article class="product-card">
@@ -153,6 +159,7 @@
       : `<p style="padding:1rem;">Trenutno nema proizvoda za prikaz.</p>`;
   }
 
+  // Iscrtava linkove ka stranicama i zadržava izbor sortiranja u URL fragmentu.
   function renderPaginator(totalItems, currentPage, pageSize) {
     const nav = qs("#paginator");
     if (!nav) return;
@@ -233,6 +240,7 @@
     }
   }
 
+  // Povezuje paginaciju sa URL-om i vraća stranicu i sortiranje iz istorije pregledača.
   function attachHandlers(state) {
     const nav = qs("#paginator");
     if (!nav) return;
@@ -374,6 +382,7 @@
     });
   }
 
+  // Osvežava listing i vraća se na prvu stranicu kada filter smanji broj stranica.
   function update(state, opts = { scroll: true }) {
     setBusy(true); // ADD
 
@@ -402,8 +411,9 @@
   }
 
   document.addEventListener("DOMContentLoaded", async () => {
-    const category = getCategoryFromPath();
     const grid = qs(".products-grid");
+    // Flat URL grupe ne sadrži matičnu kategoriju. Nju i adresu kartica ispisuje SEO generator.
+    const category = grid?.dataset.category || getCategoryFromPath();
     const nav = qs("#paginator");
     if (!category || !grid || !nav) return;
 
@@ -417,7 +427,9 @@
     try {
       setBusy(true); // ADD
 
-      const res = await fetch(`/pages/products/${encodeURIComponent(category)}/cards/data.json`, { cache: "no-store" });
+      const cardsUrl = grid.dataset.cardsUrl || `/pages/products/${encodeURIComponent(category)}/cards/data.json`;
+      if (new URL(cardsUrl, location.origin).origin !== location.origin) throw new Error("Kartice moraju biti sa istog sajta.");
+      const res = await fetch(cardsUrl, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
 

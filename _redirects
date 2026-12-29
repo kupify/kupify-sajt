@@ -80,6 +80,47 @@
 /pages/products/kompjuteri-i-oprema/plafonski-nosac-za-projektor-kettz-pn-k10/ /pages/products/tv-i-video/plafonski-nosac-projektora-kettz-pn-k10/ 301
 /pages/products/kompjuteri-i-oprema/sklopivo-postolje-stalak-za-projektor-kettz-np-k220/ /pages/products/tv-i-video/sklopivo-postolje-projektora-kettz-np-k220/ 301
 
+#Migracija kategorija na FLAT URL
+/pages/products/alati-i-orudja/ /kategorija/alati-i-orudja/ 301
+/pages/products/audio-oprema/ /kategorija/audio-oprema/ 301
+/pages/products/auto-oprema/ /kategorija/auto-oprema/ 301
+/pages/products/bela-tehnika-i-kucni-aparati/ /kategorija/bela-tehnika-i-kucni-aparati/ 301
+/pages/products/elektro-i-rasveta/ /kategorija/elektro-i-rasveta/ 301
+/pages/products/elektronika-i-komponente/ /kategorija/elektronika-i-komponente/ 301
+/pages/products/foto-aparati-i-kamere/ /kategorija/foto-aparati-i-kamere/ 301
+/pages/products/kompjuteri-i-oprema/ /kategorija/kompjuteri-i-oprema/ 301
+/pages/products/kupatilo-i-oprema/ /kategorija/kupatilo-i-oprema/ 301
+/pages/products/mobilni-telefoni-i-oprema/ /kategorija/mobilni-telefoni-i-oprema/ 301
+/pages/products/nega-i-licna-higijena/ /kategorija/nega-i-licna-higijena/ 301
+/pages/products/sport-razonoda-i-zabava/ /kategorija/sport-razonoda-i-zabava/ 301
+/pages/products/tv-i-video/ /kategorija/tv-i-video/ 301
+/pages/products/uredjenje-kuce/ /kategorija/uredjenje-kuce/ 301
+/pages/products/kompjuteri-i-oprema/bluetooth-adapteri/ /kategorija/bluetooth-adapteri/ 301
+/pages/products/kompjuteri-i-oprema/citaci-kartica/ /kategorija/citaci-kartica/ 301
+/pages/products/kompjuteri-i-oprema/dzojstici-i-volani/ /kategorija/dzojstici-i-volani/ 301
+/pages/products/kompjuteri-i-oprema/hdd-ssd-oprema/ /kategorija/hdd-ssd-oprema/ 301
+/pages/products/kompjuteri-i-oprema/hladjenje/ /kategorija/hladjenje/ 301
+/pages/products/kompjuteri-i-oprema/kablovi-i-adapteri/ /kategorija/racunarski-kablovi-i-adapteri/ 301
+/pages/products/kompjuteri-i-oprema/laptop-postolja/ /kategorija/laptop-postolja/ 301
+/pages/products/kompjuteri-i-oprema/mrezna-oprema/ /kategorija/mrezna-oprema/ 301
+/pages/products/kompjuteri-i-oprema/nosaci-za-monitore/ /kategorija/nosaci-za-monitore/ 301
+/pages/products/kompjuteri-i-oprema/pc-napajanja/ /kategorija/pc-napajanja/ 301
+/pages/products/kompjuteri-i-oprema/tastature/ /kategorija/tastature/ 301
+/pages/products/kompjuteri-i-oprema/usb-fles-memorije/ /kategorija/usb-fles-memorije/ 301
+/pages/products/kompjuteri-i-oprema/usb-hubovi/ /kategorija/usb-hubovi/ 301
+/pages/products/kompjuteri-i-oprema/web-kamere/ /kategorija/web-kamere/ 301
+/pages/products/kompjuteri-i-oprema/zvucne-kartice/ /kategorija/zvucne-kartice/ 301
+/pages/products/tv-i-video/antene/ /kategorija/antene/ 301
+/pages/products/tv-i-video/daljinski-upravljaci/ /kategorija/daljinski-upravljaci/ 301
+/pages/products/tv-i-video/kablovi-i-adapteri/ /kategorija/tv-kablovi-i-adapteri/ 301
+/pages/products/tv-i-video/nosaci-za-projektore/ /kategorija/nosaci-za-projektore/ 301
+/pages/products/tv-i-video/police-za-tv-opremu/ /kategorija/police-za-tv-opremu/ 301
+/pages/products/tv-i-video/projektori/ /kategorija/projektori/ 301
+/pages/products/tv-i-video/risiveri/ /kategorija/risiveri/ 301
+/pages/products/tv-i-video/tv-nosaci/ /kategorija/tv-nosaci/ 301
+/pages/search/ /pretraga/ 301
+/pages/search/index.json /pretraga/index.json 301
+
 # 2026-05-29 | URL migration | KPF-000122 | /pages/products/tv-i-video/zglobni-zidni-tv-nosac-kettz-tvn-5502/ -> /pages/products/tv-i-video/kettz-tvn-5502-zglobni-zidni-tv-nosac/
 /pages/products/tv-i-video/zglobni-zidni-tv-nosac-kettz-tvn-5502/ /pages/products/tv-i-video/kettz-tvn-5502-zglobni-zidni-tv-nosac/ 301
 

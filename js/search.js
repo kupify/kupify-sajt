@@ -1,11 +1,17 @@
 // KUPIFY — javna pretraga proizvoda
 //
 // ŠTA OVAJ FAJL RADI
-// - Učitava indeks /pages/search/index.json, rangira rezultate i prikazuje kartice.
+// - Učitava JSON sa putanje iz HTML-a, rangira rezultate i prikazuje kartice.
 // - Koristi putanju iz indeksa, uz staru putanju za zapise bez važećeg url polja.
 // - Zavisnosti: elementi stranice pretrage, Fetch API i Location API.
 //
 // CHANGELOG
+// 2026-12-29
+// - Nova stranica čita /pretraga/index.json, a stari HTML koristi postojeću rezervnu adresu.
+//
+// 2026-12-28
+// - Naziv i atribut slike iz indeksa prikazuju se kao podatak uz HTML escaping.
+//
 // 2026-12-27
 // - Lokalni pregled prihvata ravni URL pod /proizvod/.
 // - Kartica koristi URL iz indeksa i podržava stariji indeks bez polja url.
@@ -13,6 +19,7 @@
 (function () {
   "use strict";
   const qs = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   // Normalizacija teksta: lowercase, uklanjanje dijakritika, -, _, / -> razmak
   const norm = (s) => (s || "")
@@ -72,11 +79,12 @@
   // HTML jedne kartice (isti markup/klase kao u kategorijama)
   function buildCardHTML(p) {
     // Indeks daje lokalnu putanju; stariji zapis i dalje koristi kategoriju i slug.
+    const name = esc(p.name || "");
     const href = typeof p.url === "string" && /^\/(?:pages\/(?:[a-z0-9-]+\/)+|proizvod\/[a-z0-9-]+\/)$/.test(p.url)
       ? p.url
       : `/pages/products/${encodeURIComponent(p.category)}/${encodeURIComponent(p.slug)}/`;
     const img = p.img_thumb
-      ? `<img class="product-img" src="${p.img_thumb}" alt="${p.name || ""}"
+      ? `<img class="product-img" src="${esc(p.img_thumb)}" alt="${name}"
             loading="lazy" decoding="async" width="150" height="150"
             onerror="this.style.display='none';">`
       : "";
@@ -90,7 +98,7 @@
     <article class="product-card">
       <a class="product-link" href="${href}">
         ${img}
-        <h4 class="product-title">${p.name || ""}</h4>
+        <h4 class="product-title">${name}</h4>
         <p class="product-price">${price}</p>
         <span class="btn-ghost">Detaljnije</span>
       </a>
@@ -235,7 +243,10 @@
 
     let items;
     try {
-      const res = await fetch("/pages/search/index.json", {
+      // Novi HTML navodi adresu svog indeksa. Stari HTML koristi prethodnu putanju.
+      const indexUrl = qs(".products-grid")?.dataset.searchIndexUrl || "/pages/search/index.json";
+      if (new URL(indexUrl, location.origin).origin !== location.origin) throw new Error("Indeks mora biti sa istog sajta.");
+      const res = await fetch(indexUrl, {
         cache: retry?.hidden === false ? "reload" : "default"
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
