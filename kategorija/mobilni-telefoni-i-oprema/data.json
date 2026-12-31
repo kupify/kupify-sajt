@@ -1,6 +1,6 @@
 {
   "category": "mobilni-telefoni-i-oprema",
-  "total_products": 20,
+  "total_products": 21,
   "page_size": 18,
   "products": [
     {
@@ -86,6 +86,20 @@
       "brand": "Gembird",
       "sku": "CCP-USB3-AMCM-0M",
       "gtin13": "9956323457766"
+    },
+    {
+      "listing_id": "KPF-000472",
+      "name": "Adapter USB-C ženski na iPhone Lighting muški – Gembird A-USB-CF8PM-01",
+      "price_rsd": 199,
+      "slug": "gembird-a-usb-cf8pm-01-adapter-usb-c-lightning",
+      "category": "mobilni-telefoni-i-oprema",
+      "group": "kablovi-i-adapteri",
+      "date_added_sort": "2026-12-27",
+      "img_thumb": "/images/products/gembird-a-usb-cf8pm-01-adapter-usb-c-lightning-01-thumb.webp",
+      "url": "/proizvod/gembird-a-usb-cf8pm-01-adapter-usb-c-lightning/",
+      "brand": "Gembird",
+      "sku": "A-USB-CF8PM-01",
+      "gtin13": "8716309098793"
     },
     {
       "listing_id": "KPF-000353",

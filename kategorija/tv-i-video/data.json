@@ -1,6 +1,6 @@
 {
   "category": "tv-i-video",
-  "total_products": 124,
+  "total_products": 125,
   "page_size": 18,
   "products": [
     {
@@ -884,6 +884,20 @@
       "brand": "Kettz",
       "sku": "AS-K020",
       "gtin13": "8605054708265"
+    },
+    {
+      "listing_id": "KPF-000470",
+      "name": "Stalak - postolje za TV 32-55\" sa policom – Gembird TVS-55T-02",
+      "price_rsd": 8999,
+      "slug": "gembird-tvs-55t-02-postolje-za-tv-sa-policom",
+      "category": "tv-i-video",
+      "group": "tv-nosaci",
+      "date_added_sort": "2026-12-27",
+      "img_thumb": "/images/products/gembird-tvs-55t-02-postolje-za-tv-sa-policom-01-thumb.webp",
+      "url": "/proizvod/gembird-tvs-55t-02-postolje-za-tv-sa-policom/",
+      "brand": "Gembird",
+      "sku": "TVS-55T-02",
+      "gtin13": "8716309135092"
     },
     {
       "listing_id": "KPF-000471",
